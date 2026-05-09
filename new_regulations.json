@@ -1,0 +1,2888 @@
+[
+    {
+      "id": "gdpr-1",
+      "title": "GDPR - Lawful Basis for Processing",
+      "regulation_type": "GDPR",
+      "text": "Organizations must identify and document a lawful basis for processing personal data, such as consent, contract, legal obligation, vital interests, public task, or legitimate interests."
+    },
+    {
+      "id": "gdpr-2",
+      "title": "GDPR - Data Retention & Deletion Policies",
+      "regulation_type": "GDPR",
+      "text": "Companies must implement retention schedules ensuring personal data is retained only as long as necessary and securely deleted thereafter."
+    },
+    {
+      "id": "gdpr-3",
+      "title": "GDPR - Right to Access",
+      "regulation_type": "GDPR",
+      "text": "Organizations must respond to data subject access requests within one month and provide individuals copies of their personal data and processing information."
+    },
+    {
+      "id": "gdpr-4",
+      "title": "GDPR - Right to Erasure",
+      "regulation_type": "GDPR",
+      "text": "Individuals have the right to request deletion of their personal data, which must be executed without undue delay unless legal exemptions apply."
+    },
+    {
+      "id": "gdpr-5",
+      "title": "GDPR - Data Breach Notification",
+      "regulation_type": "GDPR",
+      "text": "Controllers must notify supervisory authorities of personal data breaches within 72 hours and inform affected data subjects when the breach creates a high risk."
+    },
+    {
+      "id": "gdpr-6",
+      "title": "GDPR - Processor & Vendor Controls",
+      "regulation_type": "GDPR",
+      "text": "Controllers must ensure processors implement adequate technical and organizational measures via data processing agreements and vendor due diligence."
+    },
+    {
+      "id": "gdpr-7",
+      "title": "GDPR - Data Minimization",
+      "regulation_type": "GDPR",
+      "text": "Organizations must collect only the personal data necessary for a specified purpose and avoid unnecessary or excessive processing."
+    },
+    {
+      "id": "gdpr-8",
+      "title": "GDPR - Privacy by Design",
+      "regulation_type": "GDPR",
+      "text": "Privacy principles must be integrated into systems and processes from design through deployment to ensure default privacy protections."
+    },
+    {
+      "id": "gdpr-9",
+      "title": "GDPR - Profiling & Automated Decision Making",
+      "regulation_type": "GDPR",
+      "text": "Individuals must be informed when subjected to automated decision-making and profiling and be provided rights to obtain human intervention and explanation."
+    },
+    {
+      "id": "gdpr-10",
+      "title": "GDPR - Data Protection Impact Assessment (DPIA)",
+      "regulation_type": "GDPR",
+      "text": "DPIAs must be conducted for processing likely to result in high risk to individuals' rights and freedoms, with mitigation documented."
+    },
+    {
+      "id": "gdpr-11",
+      "title": "GDPR - Consent Management",
+      "regulation_type": "GDPR",
+      "text": "Consent must be freely given, specific, informed, unambiguous, revocable, and recorded with timestamps and scope."
+    },
+    {
+      "id": "gdpr-12",
+      "title": "GDPR - Data Portability",
+      "regulation_type": "GDPR",
+      "text": "Data subjects must be able to receive their personal data in a structured, commonly used, machine-readable format and transmit it to another controller."
+    },
+    {
+      "id": "gdpr-13",
+      "title": "GDPR - Records of Processing Activities",
+      "regulation_type": "GDPR",
+      "text": "Controllers and processors must maintain records of processing activities including purposes, categories, recipients, and retention periods."
+    },
+    {
+      "id": "gdpr-14",
+      "title": "GDPR - Data Transfer Safeguards",
+      "regulation_type": "GDPR",
+      "text": "Transfers of personal data outside the EEA must use approved mechanisms such as adequacy decisions, SCCs, or binding corporate rules."
+    },
+    {
+      "id": "gdpr-15",
+      "title": "GDPR - Special Category Data Controls",
+      "regulation_type": "GDPR",
+      "text": "Processing special category data requires additional legal bases and stronger safeguards, including explicit consent or statutory exemption."
+    },
+    {
+      "id": "gdpr-16",
+      "title": "GDPR - Data Protection Officer (DPO) Appointment",
+      "regulation_type": "GDPR",
+      "text": "Organizations meeting criteria must appoint a DPO with independence and resources to advise on GDPR compliance and act as a liaison with authorities."
+    },
+    {
+      "id": "gdpr-17",
+      "title": "GDPR - Transparency & Privacy Notices",
+      "regulation_type": "GDPR",
+      "text": "Privacy notices must be concise, intelligible, and provide information on processing purposes, legal basis, retention, and rights."
+    },
+    {
+      "id": "gdpr-18",
+      "title": "GDPR - Joint Controller Agreements",
+      "regulation_type": "GDPR",
+      "text": "Where joint controllership exists, organizations must define responsibilities for compliance, data subject requests, and disclosures."
+    },
+    {
+      "id": "gdpr-19",
+      "title": "GDPR - Supervisory Authority Cooperation",
+      "regulation_type": "GDPR",
+      "text": "Organizations must cooperate with supervisory authorities during investigations and follow their guidance on cross-border matters."
+    },
+    {
+      "id": "gdpr-20",
+      "title": "GDPR - Training & Awareness",
+      "regulation_type": "GDPR",
+      "text": "Staff handling personal data must receive role-appropriate GDPR training to recognize data subject requests and security obligations."
+    },
+    {
+      "id": "gdpr-21",
+      "title": "GDPR - Data Quality & Accuracy",
+      "regulation_type": "GDPR",
+      "text": "Organizations must take reasonable steps to ensure personal data is accurate, kept up to date, and corrected when necessary."
+    },
+    {
+      "id": "gdpr-22",
+      "title": "GDPR - Children’s Data Protections",
+      "regulation_type": "GDPR",
+      "text": "Processing children's data requires parental consent for services offered directly to minors and clear age-verification where applicable."
+    },
+    {
+      "id": "gdpr-23",
+      "title": "GDPR - Processor Security Obligations",
+      "regulation_type": "GDPR",
+      "text": "Processors must implement appropriate technical and organizational measures and only process data per controller instructions."
+    },
+    {
+      "id": "gdpr-24",
+      "title": "GDPR - Anonymization & Pseudonymization",
+      "regulation_type": "GDPR",
+      "text": "Where feasible, personal data should be pseudonymized or anonymized to reduce identification risk while enabling processing."
+    },
+    {
+      "id": "gdpr-25",
+      "title": "GDPR - Complaint Handling",
+      "regulation_type": "GDPR",
+      "text": "Organizations must implement processes to receive, investigate, and resolve data protection complaints from data subjects."
+    },
+    {
+      "id": "gdpr-26",
+      "title": "GDPR - Data Mapping",
+      "regulation_type": "GDPR",
+      "text": "Maintain up-to-date data flow maps that document where personal data originates, moves, and resides across systems and third parties."
+    },
+    {
+      "id": "gdpr-27",
+      "title": "GDPR - Accountability Principle",
+      "regulation_type": "GDPR",
+      "text": "Controllers must demonstrate compliance through policies, records, DPIAs, training, and appointed responsible personnel."
+    },
+    {
+      "id": "gdpr-28",
+      "title": "GDPR - Right to Restrict Processing",
+      "regulation_type": "GDPR",
+      "text": "Data subjects may request restriction of processing while disputes over accuracy or lawfulness are resolved."
+    },
+    {
+      "id": "gdpr-29",
+      "title": "GDPR - Right to Object",
+      "regulation_type": "GDPR",
+      "text": "Individuals can object to processing based on legitimate interests or direct marketing and organizations must cease processing unless compelling reasons exist."
+    },
+    {
+      "id": "gdpr-30",
+      "title": "GDPR - Data Export Logging",
+      "regulation_type": "GDPR",
+      "text": "Records of cross-border transfers must be kept, including the legal mechanism and safeguards applied."
+    },
+    {
+      "id": "gdpr-31",
+      "title": "GDPR - Security by Default",
+      "regulation_type": "GDPR",
+      "text": "Systems must implement privacy-protective defaults to minimize data collection and sharing without user action."
+    },
+    {
+      "id": "gdpr-32",
+      "title": "GDPR - Data Subject Communication Channels",
+      "regulation_type": "GDPR",
+      "text": "Provide accessible channels for data subjects to exercise rights, including web forms, email, and postal options."
+    },
+    {
+      "id": "gdpr-33",
+      "title": "GDPR - Automated Decision Explanations",
+      "regulation_type": "GDPR",
+      "text": "Where automated decisions significantly affect individuals, provide meaningful information about the logic involved and safeguards."
+    },
+    {
+      "id": "gdpr-34",
+      "title": "GDPR - Consent Withdrawal Process",
+      "regulation_type": "GDPR",
+      "text": "Implement simple mechanisms for data subjects to withdraw consent and ensure processing stops where withdrawal is valid."
+    },
+    {
+      "id": "gdpr-35",
+      "title": "GDPR - Joint Breach Response",
+      "regulation_type": "GDPR",
+      "text": "Controllers and processors must coordinate breach response actions, communications, and evidence preservation."
+    },
+    {
+      "id": "gdpr-36",
+      "title": "GDPR - Legitimate Interest Assessment",
+      "regulation_type": "GDPR",
+      "text": "When relying on legitimate interests, document balancing tests showing minimal impact on data subjects and necessity of processing."
+    },
+    {
+      "id": "gdpr-37",
+      "title": "GDPR - Employee Data Protections",
+      "regulation_type": "GDPR",
+      "text": "Employment-related personal data must have specific purpose limitation, access controls, and retention policies."
+    },
+    {
+      "id": "gdpr-38",
+      "title": "GDPR - Publication of Data Processing Activities",
+      "regulation_type": "GDPR",
+      "text": "Public-facing information should describe processing activities and contact points for privacy inquiries."
+    },
+    {
+      "id": "gdpr-39",
+      "title": "GDPR - Record of Data Incidents",
+      "regulation_type": "GDPR",
+      "text": "Maintain incident records with timelines, affected data categories, root cause, and mitigation steps."
+    },
+    {
+      "id": "gdpr-40",
+      "title": "GDPR - Data Protection Clauses in Contracts",
+      "regulation_type": "GDPR",
+      "text": "Include clear data protection clauses in contracts covering responsibilities, breach notification, and audit rights."
+    },
+    {
+      "id": "gdpr-41",
+      "title": "GDPR - Cross-border Onboarding Controls",
+      "regulation_type": "GDPR",
+      "text": "Ensure foreign subsidiaries and vendors comply with GDPR via local policies and contractual commitments."
+    },
+    {
+      "id": "gdpr-42",
+      "title": "GDPR - Consent Granularity",
+      "regulation_type": "GDPR",
+      "text": "Obtain granular consent for multiple processing activities rather than broad, aggregated consent."
+    },
+    {
+      "id": "gdpr-43",
+      "title": "GDPR - Data Subject Rights Log",
+      "regulation_type": "GDPR",
+      "text": "Log all data subject requests and responses for proof of compliance and trending analysis."
+    },
+    {
+      "id": "gdpr-44",
+      "title": "GDPR - Cross-System Data Deletion",
+      "regulation_type": "GDPR",
+      "text": "Deletion requests must propagate to backups, caches, analytics, and third parties where feasible."
+    },
+    {
+      "id": "gdpr-45",
+      "title": "GDPR - Data Transfer Impact Assessment",
+      "regulation_type": "GDPR",
+      "text": "Assess risks and legal bases before transferring data to jurisdictions with different protection levels."
+    },
+    {
+      "id": "gdpr-46",
+      "title": "GDPR - Vendor Sub-Processor Controls",
+      "regulation_type": "GDPR",
+      "text": "Processors must obtain prior authorization before engaging sub-processors and flow down contractual obligations."
+    },
+    {
+      "id": "gdpr-47",
+      "title": "GDPR - Marketing Opt-Out Mechanisms",
+      "regulation_type": "GDPR",
+      "text": "Provide easy opt-out for direct marketing and honor suppression lists across all channels."
+    },
+    {
+      "id": "gdpr-48",
+      "title": "GDPR - DPIA Review Board",
+      "regulation_type": "GDPR",
+      "text": "Establish governance to review and approve DPIAs for high-risk projects and technologies."
+    },
+    {
+      "id": "gdpr-49",
+      "title": "GDPR - Data Subject Consent Records",
+      "regulation_type": "GDPR",
+      "text": "Maintain auditable records of consent including scope, timestamp, and withdrawal status."
+    },
+    {
+      "id": "gdpr-50",
+      "title": "GDPR - Regular Privacy Audits",
+      "regulation_type": "GDPR",
+      "text": "Conduct periodic privacy audits to verify adherence to GDPR obligations and remediation effectiveness."
+    },
+    {
+      "id": "iso27001-1",
+      "title": "ISO27001 - Asset Inventory",
+      "regulation_type": "ISO27001",
+      "text": "Maintain an up-to-date inventory of information assets with owners, classification, and acceptable use."
+    },
+    {
+      "id": "iso27001-2",
+      "title": "ISO27001 - Access Control Policy",
+      "regulation_type": "ISO27001",
+      "text": "Define user provisioning, de-provisioning, authentication, authorization, and privileged access procedures in a formal policy."
+    },
+    {
+      "id": "iso27001-3",
+      "title": "ISO27001 - Cryptographic Controls",
+      "regulation_type": "ISO27001",
+      "text": "Implement encryption for data at rest and in transit and manage cryptographic keys according to standards."
+    },
+    {
+      "id": "iso27001-4",
+      "title": "ISO27001 - Logging & Monitoring",
+      "regulation_type": "ISO27001",
+      "text": "Enable event logging, centralized collection, and regular review to detect unauthorized access or anomalies."
+    },
+    {
+      "id": "iso27001-5",
+      "title": "ISO27001 - Secure Configuration Baselines",
+      "regulation_type": "ISO27001",
+      "text": "Apply and maintain secure configuration baselines for servers, databases, and network devices."
+    },
+    {
+      "id": "iso27001-6",
+      "title": "ISO27001 - Physical Security Controls",
+      "regulation_type": "ISO27001",
+      "text": "Restrict physical access to critical facilities with badge controls, CCTV, and visitor logging."
+    },
+    {
+      "id": "iso27001-7",
+      "title": "ISO27001 - Information Classification",
+      "regulation_type": "ISO27001",
+      "text": "Classify information assets by sensitivity and handle them according to defined protection levels."
+    },
+    {
+      "id": "iso27001-8",
+      "title": "ISO27001 - Business Continuity Management",
+      "regulation_type": "ISO27001",
+      "text": "Maintain and test business continuity and disaster recovery plans to ensure timely restoration of operations."
+    },
+    {
+      "id": "iso27001-9",
+      "title": "ISO27001 - Supplier Security Management",
+      "regulation_type": "ISO27001",
+      "text": "Include security requirements and monitoring in supplier contracts and onboarding processes."
+    },
+    {
+      "id": "iso27001-10",
+      "title": "ISO27001 - Mobile & Remote Work Controls",
+      "regulation_type": "ISO27001",
+      "text": "Define protections for mobile devices and remote access including MDM, encryption, and secure VPN usage."
+    },
+    {
+      "id": "iso27001-11",
+      "title": "ISO27001 - Personnel Security",
+      "regulation_type": "ISO27001",
+      "text": "Implement background checks, role-based access, and security training for all staff."
+    },
+    {
+      "id": "iso27001-12",
+      "title": "ISO27001 - Patch Management",
+      "regulation_type": "ISO27001",
+      "text": "Maintain a formal patching schedule and rapid deployment process for critical vulnerabilities."
+    },
+    {
+      "id": "iso27001-13",
+      "title": "ISO27001 - Change Management",
+      "regulation_type": "ISO27001",
+      "text": "Apply controlled change procedures including approvals, testing, and rollback plans for system changes."
+    },
+    {
+      "id": "iso27001-14",
+      "title": "ISO27001 - Vulnerability Management",
+      "regulation_type": "ISO27001",
+      "text": "Conduct regular vulnerability scans and remediate findings based on risk-prioritized timelines."
+    },
+    {
+      "id": "iso27001-15",
+      "title": "ISO27001 - Incident Management",
+      "regulation_type": "ISO27001",
+      "text": "Establish incident detection, response, containment, and post-incident review processes."
+    },
+    {
+      "id": "iso27001-16",
+      "title": "ISO27001 - Secure Development Lifecycle",
+      "regulation_type": "ISO27001",
+      "text": "Integrate security into development with code reviews, static analysis, and secure coding standards."
+    },
+    {
+      "id": "iso27001-17",
+      "title": "ISO27001 - Information Transfer Policies",
+      "regulation_type": "ISO27001",
+      "text": "Define secure methods for transferring information internally and externally, including encryption and approvals."
+    },
+    {
+      "id": "iso27001-18",
+      "title": "ISO27001 - Access Logging",
+      "regulation_type": "ISO27001",
+      "text": "Log privileged access and administrative actions and review them for signs of misuse."
+    },
+    {
+      "id": "iso27001-19",
+      "title": "ISO27001 - Asset Disposal",
+      "regulation_type": "ISO27001",
+      "text": "Securely wipe or destroy storage media and devices before disposal or redeployment."
+    },
+    {
+      "id": "iso27001-20",
+      "title": "ISO27001 - Management Review",
+      "regulation_type": "ISO27001",
+      "text": "Top management must review ISMS performance, objectives, and improvement opportunities periodically."
+    },
+    {
+      "id": "iso27001-21",
+      "title": "ISO27001 - Threat Intelligence Integration",
+      "regulation_type": "ISO27001",
+      "text": "Incorporate threat intelligence feeds into security monitoring and response processes."
+    },
+    {
+      "id": "iso27001-22",
+      "title": "ISO27001 - Separation of Development and Production",
+      "regulation_type": "ISO27001",
+      "text": "Ensure development, test, and production environments are logically separated and access-controlled."
+    },
+    {
+      "id": "iso27001-23",
+      "title": "ISO27001 - Logging Retention Policy",
+      "regulation_type": "ISO27001",
+      "text": "Define how long logs are retained, archived, and purged based on compliance and business needs."
+    },
+    {
+      "id": "iso27001-24",
+      "title": "ISO27001 - Data Masking and Obfuscation",
+      "regulation_type": "ISO27001",
+      "text": "Use masking or tokenization for sensitive data used in non-production environments."
+    },
+    {
+      "id": "iso27001-25",
+      "title": "ISO27001 - Secure Backup Procedures",
+      "regulation_type": "ISO27001",
+      "text": "Backups must be performed regularly, encrypted, and tested for restorability."
+    },
+    {
+      "id": "iso27001-26",
+      "title": "ISO27001 - Key Management",
+      "regulation_type": "ISO27001",
+      "text": "Implement lifecycle management for cryptographic keys including rotation, storage, and revocation."
+    },
+    {
+      "id": "iso27001-27",
+      "title": "ISO27001 - Service Continuity Testing",
+      "regulation_type": "ISO27001",
+      "text": "Periodically test continuity plans and failover mechanisms to ensure business resilience."
+    },
+    {
+      "id": "iso27001-28",
+      "title": "ISO27001 - Privacy & Personal Data Controls",
+      "regulation_type": "ISO27001",
+      "text": "Apply ISO privacy controls to protect personal data and meet legal privacy obligations."
+    },
+    {
+      "id": "iso27001-29",
+      "title": "ISO27001 - Logging Integrity",
+      "regulation_type": "ISO27001",
+      "text": "Protect log integrity through write-once storage or cryptographic protections."
+    },
+    {
+      "id": "iso27001-30",
+      "title": "ISO27001 - Performance Metrics",
+      "regulation_type": "ISO27001",
+      "text": "Define and track ISMS KPIs to measure security posture and continuous improvement."
+    },
+    {
+      "id": "iso27001-31",
+      "title": "ISO27001 - Internal Audit Program",
+      "regulation_type": "ISO27001",
+      "text": "Conduct scheduled internal audits of ISMS controls and implement corrective actions for findings."
+    },
+    {
+      "id": "iso27001-32",
+      "title": "ISO27001 - Supplier Security Assessments",
+      "regulation_type": "ISO27001",
+      "text": "Perform regular security assessments and reviews of critical suppliers."
+    },
+    {
+      "id": "iso27001-33",
+      "title": "ISO27001 - Secure Authentication Methods",
+      "regulation_type": "ISO27001",
+      "text": "Adopt secure authentication like MFA and certificate-based methods for critical systems."
+    },
+    {
+      "id": "iso27001-34",
+      "title": "ISO27001 - Environmental Controls",
+      "regulation_type": "ISO27001",
+      "text": "Protect physical data centers with environmental sensors for temperature, humidity, and power anomalies."
+    },
+    {
+      "id": "iso27001-35",
+      "title": "ISO27001 - Data Loss Prevention",
+      "regulation_type": "ISO27001",
+      "text": "Implement DLP controls to detect and prevent unauthorized exfiltration of sensitive data."
+    },
+    {
+      "id": "iso27001-36",
+      "title": "ISO27001 - Legal & Regulatory Compliance",
+      "regulation_type": "ISO27001",
+      "text": "Maintain a registry of applicable legal, regulatory, and contractual requirements and map controls to them."
+    },
+    {
+      "id": "iso27001-37",
+      "title": "ISO27001 - Secure Disposal of Printed Materials",
+      "regulation_type": "ISO27001",
+      "text": "Ensure secure shredding and disposal procedures for printed documents containing sensitive information."
+    },
+    {
+      "id": "iso27001-38",
+      "title": "ISO27001 - Business Impact Analysis",
+      "regulation_type": "ISO27001",
+      "text": "Conduct BIAs to prioritize assets and processes for incident recovery and continuity planning."
+    },
+    {
+      "id": "iso27001-39",
+      "title": "ISO27001 - Remote Access Controls",
+      "regulation_type": "ISO27001",
+      "text": "Secure remote access with VPNs, MFA, session logging, and limited privileges."
+    },
+    {
+      "id": "iso27001-40",
+      "title": "ISO27001 - Cryptographic Policy",
+      "regulation_type": "ISO27001",
+      "text": "Define approved cryptographic algorithms, key lengths, and usage contexts in a formal policy."
+    },
+    {
+      "id": "iso27001-41",
+      "title": "ISO27001 - Data Owner Responsibilities",
+      "regulation_type": "ISO27001",
+      "text": "Assign data owners for each asset to manage classification, access, and lifecycle decisions."
+    },
+    {
+      "id": "iso27001-42",
+      "title": "ISO27001 - Secure Remote Workforce",
+      "regulation_type": "ISO27001",
+      "text": "Provide guidelines and technology to secure home offices and remote employee systems."
+    },
+    {
+      "id": "iso27001-43",
+      "title": "ISO27001 - Management of Cryptographic Material",
+      "regulation_type": "ISO27001",
+      "text": "Ensure secure generation, storage, distribution, and destruction of cryptographic material."
+    },
+    {
+      "id": "iso27001-44",
+      "title": "ISO27001 - Access Control Reviews",
+      "regulation_type": "ISO27001",
+      "text": "Conduct periodic reviews and recertifications of user access rights and group memberships."
+    },
+    {
+      "id": "iso27001-45",
+      "title": "ISO27001 - Threat Modeling",
+      "regulation_type": "ISO27001",
+      "text": "Incorporate threat modeling into design phases to identify and mitigate likely attack vectors."
+    },
+    {
+      "id": "iso27001-46",
+      "title": "ISO27001 - Data Integrity Controls",
+      "regulation_type": "ISO27001",
+      "text": "Implement checksums, hashing, and validation to ensure data integrity across systems."
+    },
+    {
+      "id": "iso27001-47",
+      "title": "ISO27001 - Separation of Duties",
+      "regulation_type": "ISO27001",
+      "text": "Define roles to prevent conflicts of interest and reduce risk of unauthorized actions."
+    },
+    {
+      "id": "iso27001-48",
+      "title": "ISO27001 - Monitoring of External Connections",
+      "regulation_type": "ISO27001",
+      "text": "Monitor and control external network connections, APIs, and integrations for abuse or compromise."
+    },
+    {
+      "id": "iso27001-49",
+      "title": "ISO27001 - Logging Access to Sensitive Data",
+      "regulation_type": "ISO27001",
+      "text": "Log access to sensitive records and enforce alerting for anomalous access patterns."
+    },
+    {
+      "id": "iso27001-50",
+      "title": "ISO27001 - Continuous Improvement",
+      "regulation_type": "ISO27001",
+      "text": "Continuously review, measure, and improve the ISMS based on incidents, audits, and metrics."
+    },
+    {
+      "id": "soc2-1",
+      "title": "SOC2 - Change Management",
+      "regulation_type": "SOC2",
+      "text": "Document and enforce standardized change procedures including planning, testing, approvals, and rollbacks."
+    },
+    {
+      "id": "soc2-2",
+      "title": "SOC2 - Logical Access Safeguards",
+      "regulation_type": "SOC2",
+      "text": "Restrict system access to authorized personnel using least privilege and role-based access control."
+    },
+    {
+      "id": "soc2-3",
+      "title": "SOC2 - Incident Response",
+      "regulation_type": "SOC2",
+      "text": "Maintain incident response plans with defined roles, escalation paths, and post-incident reviews."
+    },
+    {
+      "id": "soc2-4",
+      "title": "SOC2 - Risk Assessment Process",
+      "regulation_type": "SOC2",
+      "text": "Regularly perform documented risk assessments to identify threats, vulnerabilities, and mitigation priorities."
+    },
+    {
+      "id": "soc2-5",
+      "title": "SOC2 - Vendor Due Diligence",
+      "regulation_type": "SOC2",
+      "text": "Evaluate third-party vendors for security posture, contractual obligations, and compliance evidence."
+    },
+    {
+      "id": "soc2-6",
+      "title": "SOC2 - Monitoring & Logging",
+      "regulation_type": "SOC2",
+      "text": "Collect, centralize, and review logs to support monitoring, forensics, and audit requirements."
+    },
+    {
+      "id": "soc2-7",
+      "title": "SOC2 - Data Transmission Protection",
+      "regulation_type": "SOC2",
+      "text": "Encrypt data in transit and enforce integrity checks for transmissions across networks."
+    },
+    {
+      "id": "soc2-8",
+      "title": "SOC2 - Backup and Recovery",
+      "regulation_type": "SOC2",
+      "text": "Implement backups, offsite replicas, and test restoration procedures to support availability commitments."
+    },
+    {
+      "id": "soc2-9",
+      "title": "SOC2 - System Monitoring",
+      "regulation_type": "SOC2",
+      "text": "Use monitoring tools to detect availability issues, anomalies, and potential security incidents."
+    },
+    {
+      "id": "soc2-10",
+      "title": "SOC2 - Disaster Recovery Planning",
+      "regulation_type": "SOC2",
+      "text": "Maintain and test disaster recovery plans aligned to RTO and RPO objectives defined in SLAs."
+    },
+    {
+      "id": "soc2-11",
+      "title": "SOC2 - Encryption Key Management",
+      "regulation_type": "SOC2",
+      "text": "Control encryption key lifecycle, access, rotation, and storage for cryptographic protections."
+    },
+    {
+      "id": "soc2-12",
+      "title": "SOC2 - Segregation of Duties",
+      "regulation_type": "SOC2",
+      "text": "Ensure critical functions are separated to reduce risk of fraud or operational errors."
+    },
+    {
+      "id": "soc2-13",
+      "title": "SOC2 - Availability Monitoring",
+      "regulation_type": "SOC2",
+      "text": "Track system uptime and implement alerting for deviations from SLA thresholds."
+    },
+    {
+      "id": "soc2-14",
+      "title": "SOC2 - Secure Software Development",
+      "regulation_type": "SOC2",
+      "text": "Adopt secure development practices including threat modeling, code reviews, and security testing."
+    },
+    {
+      "id": "soc2-15",
+      "title": "SOC2 - Privacy Controls",
+      "regulation_type": "SOC2",
+      "text": "Apply privacy principles to personal data processing and ensure notice, choice, and access mechanisms."
+    },
+    {
+      "id": "soc2-16",
+      "title": "SOC2 - Employee Onboarding & Offboarding",
+      "regulation_type": "SOC2",
+      "text": "Provision and revoke access promptly during onboarding, role changes, and termination events."
+    },
+    {
+      "id": "soc2-17",
+      "title": "SOC2 - Logical Separation of Tenants",
+      "regulation_type": "SOC2",
+      "text": "Ensure multi-tenant environments isolate customer data and resources to prevent cross-access."
+    },
+    {
+      "id": "soc2-18",
+      "title": "SOC2 - Monitoring for Unauthorized Changes",
+      "regulation_type": "SOC2",
+      "text": "Detect and alert on configuration drift and unauthorized changes to critical infrastructure."
+    },
+    {
+      "id": "soc2-19",
+      "title": "SOC2 - SLA Management",
+      "regulation_type": "SOC2",
+      "text": "Define, publish, and measure service-level commitments and breach remediation processes."
+    },
+    {
+      "id": "soc2-20",
+      "title": "SOC2 - Evidence Collection & Retention",
+      "regulation_type": "SOC2",
+      "text": "Retain artifacts and evidence needed for audits, including logs, policies, and test results."
+    },
+    {
+      "id": "soc2-21",
+      "title": "SOC2 - Data Integrity Verification",
+      "regulation_type": "SOC2",
+      "text": "Implement checks to ensure data completeness, accuracy, and detect unauthorized modification."
+    },
+    {
+      "id": "soc2-22",
+      "title": "SOC2 - Continuous Improvement Process",
+      "regulation_type": "SOC2",
+      "text": "Use audit findings and metrics to implement remediation and strengthen controls continuously."
+    },
+    {
+      "id": "soc2-23",
+      "title": "SOC2 - Confidentiality Agreements",
+      "regulation_type": "SOC2",
+      "text": "Require NDAs and confidentiality clauses for employees and contractors with access to sensitive data."
+    },
+    {
+      "id": "soc2-24",
+      "title": "SOC2 - Data Lifecycle Management",
+      "regulation_type": "SOC2",
+      "text": "Define the lifecycle for data from creation to deletion including retention and archival policies."
+    },
+    {
+      "id": "soc2-25",
+      "title": "SOC2 - Secure Key Storage",
+      "regulation_type": "SOC2",
+      "text": "Store cryptographic keys in hardened key management solutions or HSMs with access controls."
+    },
+    {
+      "id": "soc2-26",
+      "title": "SOC2 - Security Awareness",
+      "regulation_type": "SOC2",
+      "text": "Provide regular security awareness training to reduce human risk and support policy compliance."
+    },
+    {
+      "id": "soc2-27",
+      "title": "SOC2 - Penetration Testing",
+      "regulation_type": "SOC2",
+      "text": "Conduct regular penetration testing to validate defenses and remediate high-risk findings."
+    },
+    {
+      "id": "soc2-28",
+      "title": "SOC2 - Configuration Backup & Integrity",
+      "regulation_type": "SOC2",
+      "text": "Back up system configurations securely and verify integrity before restorations."
+    },
+    {
+      "id": "soc2-29",
+      "title": "SOC2 - Secure Disposal of Sensitive Media",
+      "regulation_type": "SOC2",
+      "text": "Ensure secure destruction of media and devices holding confidential or regulated data."
+    },
+    {
+      "id": "soc2-30",
+      "title": "SOC2 - Access Logging for Administrative Actions",
+      "regulation_type": "SOC2",
+      "text": "Log and retain records of administrative activity to support audits and investigations."
+    },
+    {
+      "id": "soc2-31",
+      "title": "SOC2 - Multi-Factor Authentication",
+      "regulation_type": "SOC2",
+      "text": "Enforce MFA for all administrative and remote access to critical systems."
+    },
+    {
+      "id": "soc2-32",
+      "title": "SOC2 - Third-Party Audit Evidence",
+      "regulation_type": "SOC2",
+      "text": "Obtain and store third-party audit reports for critical vendors to demonstrate compliance posture."
+    },
+    {
+      "id": "soc2-33",
+      "title": "SOC2 - Data Classification & Handling",
+      "regulation_type": "SOC2",
+      "text": "Classify data and apply handling rules, encryption, and access limits based on sensitivity."
+    },
+    {
+      "id": "soc2-34",
+      "title": "SOC2 - Secure API Controls",
+      "regulation_type": "SOC2",
+      "text": "Enforce authentication, rate limiting, and input validation on public and internal APIs."
+    },
+    {
+      "id": "soc2-35",
+      "title": "SOC2 - Monitoring of Service Providers",
+      "regulation_type": "SOC2",
+      "text": "Continuously monitor service provider performance, incidents, and security posture."
+    },
+    {
+      "id": "soc2-36",
+      "title": "SOC2 - Logical Network Segmentation",
+      "regulation_type": "SOC2",
+      "text": "Segment networks to reduce attack surface and isolate sensitive environments."
+    },
+    {
+      "id": "soc2-37",
+      "title": "SOC2 - Least Privilege Enforcement",
+      "regulation_type": "SOC2",
+      "text": "Grant users the minimum permissions necessary and review privileges regularly."
+    },
+    {
+      "id": "soc2-38",
+      "title": "SOC2 - SLA Incident Reporting",
+      "regulation_type": "SOC2",
+      "text": "Report SLA-impacting incidents to customers within defined timeframes and provide remediation updates."
+    },
+    {
+      "id": "soc2-39",
+      "title": "SOC2 - Secure Build Pipelines",
+      "regulation_type": "SOC2",
+      "text": "Harden CI/CD pipelines with access controls, secrets management, and artifact signing."
+    },
+    {
+      "id": "soc2-40",
+      "title": "SOC2 - Traceability of Changes",
+      "regulation_type": "SOC2",
+      "text": "Maintain traceability from change requests through implementation and testing to ensure accountability."
+    },
+    {
+      "id": "hipaa-1",
+      "title": "HIPAA - PHI Safeguards",
+      "regulation_type": "HIPAA",
+      "text": "Protected Health Information (PHI) must be secured at rest and in transit using encryption and strong access controls."
+    },
+    {
+      "id": "hipaa-2",
+      "title": "HIPAA - Minimum Necessary Rule",
+      "regulation_type": "HIPAA",
+      "text": "Limit access to PHI to the minimum necessary to perform job duties and document role-based controls."
+    },
+    {
+      "id": "hipaa-3",
+      "title": "HIPAA - Breach Notification",
+      "regulation_type": "HIPAA",
+      "text": "Covered entities must notify affected individuals and HHS of certain breaches of unsecured PHI within required timeframes."
+    },
+    {
+      "id": "hipaa-4",
+      "title": "HIPAA - Workforce Training",
+      "regulation_type": "HIPAA",
+      "text": "Provide regular HIPAA training to workforce members on handling PHI and breach reporting procedures."
+    },
+    {
+      "id": "hipaa-5",
+      "title": "HIPAA - Audit Controls",
+      "regulation_type": "HIPAA",
+      "text": "Implement mechanisms to record and examine access and activity in systems containing PHI."
+    },
+    {
+      "id": "hipaa-6",
+      "title": "HIPAA - Device & Media Controls",
+      "regulation_type": "HIPAA",
+      "text": "Track and protect PHI on devices and media, and securely dispose or sanitize before reuse or destruction."
+    },
+    {
+      "id": "hipaa-7",
+      "title": "HIPAA - Facility Access Controls",
+      "regulation_type": "HIPAA",
+      "text": "Protect physical access to areas where PHI is stored using badge systems, visitor logs, and surveillance."
+    },
+    {
+      "id": "hipaa-8",
+      "title": "HIPAA - Transmission Security",
+      "regulation_type": "HIPAA",
+      "text": "Ensure integrity and confidentiality of PHI transmitted electronically using secure protocols and encryption."
+    },
+    {
+      "id": "hipaa-9",
+      "title": "HIPAA - Security Incident Procedures",
+      "regulation_type": "HIPAA",
+      "text": "Develop policies and procedures to detect, respond to, and report security incidents involving PHI."
+    },
+    {
+      "id": "hipaa-10",
+      "title": "HIPAA - Business Associate Agreements",
+      "regulation_type": "HIPAA",
+      "text": "Execute BAAs with vendors handling PHI that define responsibilities, permitted uses, and breach notification obligations."
+    },
+    {
+      "id": "hipaa-11",
+      "title": "HIPAA - Risk Analysis",
+      "regulation_type": "HIPAA",
+      "text": "Conduct regular risk analyses to identify vulnerabilities affecting the confidentiality, integrity, and availability of PHI."
+    },
+    {
+      "id": "hipaa-12",
+      "title": "HIPAA - Contingency Planning",
+      "regulation_type": "HIPAA",
+      "text": "Implement contingency plans to restore systems and access to PHI in case of emergencies or outages."
+    },
+    {
+      "id": "hipaa-13",
+      "title": "HIPAA - Access Controls",
+      "regulation_type": "HIPAA",
+      "text": "Implement unique user IDs, emergency access procedures, and automatic logoff to secure access to PHI."
+    },
+    {
+      "id": "hipaa-14",
+      "title": "HIPAA - Encryption for Mobile Devices",
+      "regulation_type": "HIPAA",
+      "text": "Encrypt PHI on mobile devices and support remote wipe capabilities for lost or stolen devices."
+    },
+    {
+      "id": "hipaa-15",
+      "title": "HIPAA - Data Integrity Controls",
+      "regulation_type": "HIPAA",
+      "text": "Ensure systems maintain and verify the integrity of PHI through hashing and validation controls."
+    },
+    {
+      "id": "hipaa-16",
+      "title": "HIPAA - Privacy Rule Compliance",
+      "regulation_type": "HIPAA",
+      "text": "Adhere to the HIPAA Privacy Rule for uses and disclosures of PHI, patient rights, and authorization management."
+    },
+    {
+      "id": "hipaa-17",
+      "title": "HIPAA - De-Identification Standards",
+      "regulation_type": "HIPAA",
+      "text": "Apply accepted de-identification methods before using health data for research or analytics to avoid PHI classification."
+    },
+    {
+      "id": "hipaa-18",
+      "title": "HIPAA - Documentation & Policies",
+      "regulation_type": "HIPAA",
+      "text": "Maintain documented policies, procedures, and evidence of compliance with HIPAA rules."
+    },
+    {
+      "id": "hipaa-19",
+      "title": "HIPAA - Patient Rights Management",
+      "regulation_type": "HIPAA",
+      "text": "Provide mechanisms for patients to access, amend, and obtain an accounting of disclosures of their PHI."
+    },
+    {
+      "id": "hipaa-20",
+      "title": "HIPAA - Regular Compliance Audits",
+      "regulation_type": "HIPAA",
+      "text": "Perform periodic HIPAA compliance audits and remediate identified gaps and policy deviations."
+    },
+    {
+      "id": "pci-1",
+      "title": "PCI-DSS - Cardholder Data Encryption",
+      "regulation_type": "PCI-DSS",
+      "text": "Cardholder data must be encrypted using industry-accepted cryptography and protected with robust key management."
+    },
+    {
+      "id": "pci-2",
+      "title": "PCI-DSS - Network Segmentation",
+      "regulation_type": "PCI-DSS",
+      "text": "Segment the cardholder data environment from other networks to reduce scope and exposure."
+    },
+    {
+      "id": "pci-3",
+      "title": "PCI-DSS - Vulnerability Scanning",
+      "regulation_type": "PCI-DSS",
+      "text": "Perform quarterly internal and external vulnerability scans and after significant changes to infrastructure."
+    },
+    {
+      "id": "pci-4",
+      "title": "PCI-DSS - Penetration Testing",
+      "regulation_type": "PCI-DSS",
+      "text": "Conduct periodic penetration testing to validate the security posture of systems handling payment data."
+    },
+    {
+      "id": "pci-5",
+      "title": "PCI-DSS - Access Restriction to Cardholder Data",
+      "regulation_type": "PCI-DSS",
+      "text": "Restrict access to cardholder data on a need-to-know basis and enforce MFA for administrative accounts."
+    },
+    {
+      "id": "pci-6",
+      "title": "PCI-DSS - Logging & Monitoring",
+      "regulation_type": "PCI-DSS",
+      "text": "Log access to cardholder data and maintain logs for at least one year to support investigations and audits."
+    },
+    {
+      "id": "pci-7",
+      "title": "PCI-DSS - Secure Software Development",
+      "regulation_type": "PCI-DSS",
+      "text": "Follow secure coding practices and perform code reviews for applications that process payment data."
+    },
+    {
+      "id": "pci-8",
+      "title": "PCI-DSS - Firewall & Router Configuration",
+      "regulation_type": "PCI-DSS",
+      "text": "Configure firewalls and routers to restrict traffic to the cardholder data environment with documented rules."
+    },
+    {
+      "id": "pci-9",
+      "title": "PCI-DSS - Physical Protection of Cardholder Data",
+      "regulation_type": "PCI-DSS",
+      "text": "Prevent unauthorized physical access to systems and media containing cardholder data through controlled facilities."
+    },
+    {
+      "id": "pci-10",
+      "title": "PCI-DSS - Anti-Malware Controls",
+      "regulation_type": "PCI-DSS",
+      "text": "Deploy anti-malware solutions and maintain definitions to detect and prevent malicious software."
+    },
+    {
+      "id": "pci-11",
+      "title": "PCI-DSS - Tokenization",
+      "regulation_type": "PCI-DSS",
+      "text": "Use tokenization or truncation to remove primary account numbers from systems not needing raw cardholder data."
+    },
+    {
+      "id": "pci-12",
+      "title": "PCI-DSS - Secure Key Storage",
+      "regulation_type": "PCI-DSS",
+      "text": "Store cryptographic keys securely with role-based access and key rotation policies."
+    },
+    {
+      "id": "pci-13",
+      "title": "PCI-DSS - MFA for Remote Access",
+      "regulation_type": "PCI-DSS",
+      "text": "Require MFA for all remote administrators and personnel accessing the CDE."
+    },
+    {
+      "id": "pci-14",
+      "title": "PCI-DSS - Periodic Access Reviews",
+      "regulation_type": "PCI-DSS",
+      "text": "Review and recertify access to systems that process or store cardholder data on a scheduled basis."
+    },
+    {
+      "id": "pci-15",
+      "title": "PCI-DSS - Incident Response for Payment Data",
+      "regulation_type": "PCI-DSS",
+      "text": "Include payment-data specific containment and forensic steps in incident response plans."
+    },
+    {
+      "id": "pci-16",
+      "title": "PCI-DSS - Change Control for CDE",
+      "regulation_type": "PCI-DSS",
+      "text": "Control changes in the CDE with testing, approvals, and rollback capabilities to prevent disruptions."
+    },
+    {
+      "id": "pci-17",
+      "title": "PCI-DSS - Network Time Synchronization",
+      "regulation_type": "PCI-DSS",
+      "text": "Synchronize system clocks to ensure accurate timestamps for logs and forensic analysis."
+    },
+    {
+      "id": "pci-18",
+      "title": "PCI-DSS - Employee Training on Payment Security",
+      "regulation_type": "PCI-DSS",
+      "text": "Train employees on payment security practices including handling card data and recognizing breaches."
+    },
+    {
+      "id": "pci-19",
+      "title": "PCI-DSS - Secure Storage of Authentication Data",
+      "regulation_type": "PCI-DSS",
+      "text": "Never store full track data, CVV, or PIN data after authorization; if stored temporarily, protect and delete promptly."
+    },
+    {
+      "id": "pci-20",
+      "title": "PCI-DSS - Cardholder Data Discovery",
+      "regulation_type": "PCI-DSS",
+      "text": "Regularly scan systems to discover stored cardholder data and remediate unauthorized storage locations."
+    },
+    {
+      "id": "nist-1",
+      "title": "NIST - Multi-Factor Authentication",
+      "regulation_type": "NIST",
+      "text": "Implement MFA for privileged accounts and sensitive functions to mitigate credential-based attacks."
+    },
+    {
+      "id": "nist-2",
+      "title": "NIST - Configuration Management",
+      "regulation_type": "NIST",
+      "text": "Document and enforce baseline configurations for systems and monitor deviations continuously."
+    },
+    {
+      "id": "nist-3",
+      "title": "NIST - Patch Management",
+      "regulation_type": "NIST",
+      "text": "Apply patches based on prioritized risk timelines and verify successful deployment across assets."
+    },
+    {
+      "id": "nist-4",
+      "title": "NIST - Intrusion Detection & Prevention",
+      "regulation_type": "NIST",
+      "text": "Deploy IDS/IPS solutions to detect, alert, and block suspicious network activities and intrusions."
+    },
+    {
+      "id": "nist-5",
+      "title": "NIST - Contingency & Continuity Planning",
+      "regulation_type": "NIST",
+      "text": "Develop contingency plans and exercises to maintain mission-essential functions during disruptions."
+    },
+    {
+      "id": "nist-6",
+      "title": "NIST - Access Enforcement",
+      "regulation_type": "NIST",
+      "text": "Enforce least privilege, role separation, and session management to protect resources."
+    },
+    {
+      "id": "nist-7",
+      "title": "NIST - Security Awareness Training",
+      "regulation_type": "NIST",
+      "text": "Provide ongoing security awareness to employees focusing on phishing, social engineering, and secure practices."
+    },
+    {
+      "id": "nist-8",
+      "title": "NIST - Encryption Standards",
+      "regulation_type": "NIST",
+      "text": "Adopt federally approved cryptographic algorithms and ensure proper key lifecycle management."
+    },
+    {
+      "id": "nist-9",
+      "title": "NIST - Incident Handling",
+      "regulation_type": "NIST",
+      "text": "Implement structured incident handling procedures covering detection, analysis, containment, and recovery."
+    },
+    {
+      "id": "nist-10",
+      "title": "NIST - Audit Record Retention",
+      "regulation_type": "NIST",
+      "text": "Protect and retain audit records to facilitate investigation and comply with retention requirements."
+    },
+    {
+      "id": "nist-11",
+      "title": "NIST - Supply Chain Risk Management",
+      "regulation_type": "NIST",
+      "text": "Identify and mitigate supply chain risks including vendor compromise and dependency failures."
+    },
+    {
+      "id": "nist-12",
+      "title": "NIST - System & Communications Protection",
+      "regulation_type": "NIST",
+      "text": "Protect systems and communications using segmentation, encryption, and boundary defenses."
+    },
+    {
+      "id": "nist-13",
+      "title": "NIST - Protective Technology",
+      "regulation_type": "NIST",
+      "text": "Deploy protective technologies like EDR, firewalls, and DLP with centralized management and monitoring."
+    },
+    {
+      "id": "nist-14",
+      "title": "NIST - Identity & Access Management",
+      "regulation_type": "NIST",
+      "text": "Establish IAM controls, provisioning workflows, and identity proofing for system users and services."
+    },
+    {
+      "id": "nist-15",
+      "title": "NIST - Asset Management",
+      "regulation_type": "NIST",
+      "text": "Maintain a complete inventory of assets and associate security attributes for each asset."
+    },
+    {
+      "id": "nist-16",
+      "title": "NIST - Data Protection & Privacy",
+      "regulation_type": "NIST",
+      "text": "Implement data protection techniques and privacy assessments aligned to data criticality and risk."
+    },
+    {
+      "id": "nist-17",
+      "title": "NIST - Recovery Planning",
+      "regulation_type": "NIST",
+      "text": "Develop recovery plans to restore capabilities after cyber incidents and test them regularly."
+    },
+    {
+      "id": "nist-18",
+      "title": "NIST - Configuration Change Control",
+      "regulation_type": "NIST",
+      "text": "Use controlled change processes with testing, approvals, and rollback mechanisms to avoid unintended risks."
+    },
+    {
+      "id": "nist-19",
+      "title": "NIST - Security Measurement & Metrics",
+      "regulation_type": "NIST",
+      "text": "Define key security metrics and collect data to measure control effectiveness and risk trends."
+    },
+    {
+      "id": "nist-20",
+      "title": "NIST - Logging & Correlation",
+      "regulation_type": "NIST",
+      "text": "Centralize log collection and correlate events for timely detection of threats and anomalies."
+    },
+    {
+      "id": "nist-21",
+      "title": "NIST - Endpoint Security",
+      "regulation_type": "NIST",
+      "text": "Implement endpoint protections, patching, and monitoring to reduce compromise risk on workstations and servers."
+    },
+    {
+      "id": "nist-22",
+      "title": "NIST - Secure Network Architecture",
+      "regulation_type": "NIST",
+      "text": "Design network architecture to reduce blast radius and enforce granular controls between segments."
+    },
+    {
+      "id": "nist-23",
+      "title": "NIST - Cloud Security Controls",
+      "regulation_type": "NIST",
+      "text": "Apply cloud-specific security controls for identity, encryption, networking, and shared responsibility clarity."
+    },
+    {
+      "id": "nist-24",
+      "title": "NIST - Malware Defense",
+      "regulation_type": "NIST",
+      "text": "Detect, block, and remove malware using updated signatures, behavior analytics, and isolation techniques."
+    },
+    {
+      "id": "nist-25",
+      "title": "nist-25",
+      "regulation_type": "NIST",
+      "text": "Documented business impact analysis should drive prioritization of recovery efforts and critical control investments."
+    },
+    {
+      "id": "supply-1",
+      "title": "Third-Party Vendor Risk Management",
+      "regulation_type": "SupplyChain",
+      "text": "Evaluate vendors for cybersecurity, privacy, operational resilience, and regulatory compliance prior to onboarding."
+    },
+    {
+      "id": "supply-2",
+      "title": "Supplier Contract Security Clauses",
+      "regulation_type": "SupplyChain",
+      "text": "Include confidentiality, security obligations, audit rights, breach notification, and subcontractor controls in vendor contracts."
+    },
+    {
+      "id": "supply-3",
+      "title": "Continuous Supplier Monitoring",
+      "regulation_type": "SupplyChain",
+      "text": "Monitor suppliers periodically for compliance deviations, incidents, and performance metrics."
+    },
+    {
+      "id": "supply-4",
+      "title": "Supplier Onboarding Risk Assessment",
+      "regulation_type": "SupplyChain",
+      "text": "Perform risk assessments for new suppliers covering data access, financial stability, and security posture."
+    },
+    {
+      "id": "supply-5",
+      "title": "Supplier Offboarding Controls",
+      "regulation_type": "SupplyChain",
+      "text": "Revoke supplier access, collect assets, and ensure data return or secure deletion upon contract termination."
+    },
+    {
+      "id": "supply-6",
+      "title": "Supplier Performance Reviews",
+      "regulation_type": "SupplyChain",
+      "text": "Conduct regular reviews to ensure SLAs, security requirements, and remediation obligations are met."
+    },
+    {
+      "id": "supply-7",
+      "title": "Supply Chain Incident Reporting",
+      "regulation_type": "SupplyChain",
+      "text": "Require vendors to report security incidents affecting the organization within contractual timeframes."
+    },
+    {
+      "id": "supply-8",
+      "title": "Third-Party Security Testing",
+      "regulation_type": "SupplyChain",
+      "text": "High-risk third parties must undergo penetration testing or independent security audits."
+    },
+    {
+      "id": "supply-9",
+      "title": "Supplier Compliance Documentation",
+      "regulation_type": "SupplyChain",
+      "text": "Collect and store supplier compliance certifications such as SOC 2, ISO 27001, or PCI where applicable."
+    },
+    {
+      "id": "supply-10",
+      "title": "Data Sharing & Usage Controls",
+      "regulation_type": "SupplyChain",
+      "text": "Limit and document data shared with suppliers and enforce controls to restrict unauthorized use or retention."
+    },
+    {
+      "id": "supply-11",
+      "title": "Supplier Network Segmentation",
+      "regulation_type": "SupplyChain",
+      "text": "Isolate supplier access to limited network zones and monitor for anomalous activity."
+    },
+    {
+      "id": "supply-12",
+      "title": "Supplier Credential Management",
+      "regulation_type": "SupplyChain",
+      "text": "Mandate MFA and unique credentials for vendor access and rotate shared secrets regularly."
+    },
+    {
+      "id": "supply-13",
+      "title": "Supplier Data Breach Liability",
+      "regulation_type": "SupplyChain",
+      "text": "Contractually define vendor liability and remediation responsibilities for data breaches and security failures."
+    },
+    {
+      "id": "supply-14",
+      "title": "Supplier Subcontractor Oversight",
+      "regulation_type": "SupplyChain",
+      "text": "Ensure primary suppliers manage subcontractors with comparable security controls and contractual flow-downs."
+    },
+    {
+      "id": "supply-15",
+      "title": "Supplier Access Approval Workflows",
+      "regulation_type": "SupplyChain",
+      "text": "Implement formal approval workflows for granting supplier access to systems and data."
+    },
+    {
+      "id": "supply-16",
+      "title": "Supplier Security KPIs",
+      "regulation_type": "SupplyChain",
+      "text": "Define and track KPIs for supplier security performance like patch timeliness, incidents, and audit results."
+    },
+    {
+      "id": "supply-17",
+      "title": "Supplier Data Encryption Requirements",
+      "regulation_type": "SupplyChain",
+      "text": "Require encryption at rest and in transit for supplier-hosted data and APIs."
+    },
+    {
+      "id": "supply-18",
+      "title": "Supplier Risk Tiering",
+      "regulation_type": "SupplyChain",
+      "text": "Classify suppliers by risk level and apply enhanced controls and monitoring for high-risk categories."
+    },
+    {
+      "id": "supply-19",
+      "title": "Supplier Change Notification",
+      "regulation_type": "SupplyChain",
+      "text": "Require suppliers to notify the organization of significant changes such as mergers, relocations, or control changes."
+    },
+    {
+      "id": "supply-20",
+      "title": "Supplier Backup & Recovery Expectations",
+      "regulation_type": "SupplyChain",
+      "text": "Ensure suppliers maintain backups and recovery processes aligned with contractual RTO/RPO requirements."
+    },
+    {
+      "id": "ccpa-1",
+      "title": "CCPA - Consumer Right to Know",
+      "regulation_type": "CCPA",
+      "text": "Provide consumers with details on categories of personal data collected, sources, purposes, and third-party disclosures."
+    },
+    {
+      "id": "ccpa-2",
+      "title": "CCPA - Right to Delete",
+      "regulation_type": "CCPA",
+      "text": "Honor consumer requests to delete personal information subject to allowable exceptions."
+    },
+    {
+      "id": "ccpa-3",
+      "title": "CCPA - Right to Opt-Out of Sale",
+      "regulation_type": "CCPA",
+      "text": "Provide a clear mechanism for consumers to opt-out of the sale of their personal information."
+    },
+    {
+      "id": "ccpa-4",
+      "title": "CCPA - Non-Discrimination",
+      "regulation_type": "CCPA",
+      "text": "Do not discriminate against consumers for exercising their CCPA rights, including by denying services or charging different prices."
+    },
+    {
+      "id": "ccpa-5",
+      "title": "CCPA - Data Inventory for California Residents",
+      "regulation_type": "CCPA",
+      "text": "Maintain a map of California residents' data processing activities including recipients and retention periods."
+    },
+    {
+      "id": "ccpa-6",
+      "title": "CCPA - Authorized Agent Verification",
+      "regulation_type": "CCPA",
+      "text": "Verify identity and authorization when processing requests submitted by an authorized agent on behalf of a consumer."
+    },
+    {
+      "id": "ccpa-7",
+      "title": "CCPA - Privacy Notice Updates",
+      "regulation_type": "CCPA",
+      "text": "Update privacy notices to include consumer rights, opt-out links, and categories of information sold or shared."
+    },
+    {
+      "id": "ccpa-8",
+      "title": "CCPA - Data Minimization for California",
+      "regulation_type": "CCPA",
+      "text": "Limit collection of California residents' personal data to what is reasonably necessary for the disclosed purpose."
+    },
+    {
+      "id": "ccpa-9",
+      "title": "CCPA - Recordkeeping of Consumer Requests",
+      "regulation_type": "CCPA",
+      "text": "Log consumer requests, verification steps, actions taken, and response timelines for compliance evidence."
+    },
+    {
+      "id": "ccpa-10",
+      "title": "CCPA - Opt-Out Mechanism Security",
+      "regulation_type": "CCPA",
+      "text": "Securely process opt-out requests and ensure that preferences propagate across marketing and data sharing systems."
+    },
+    {
+      "id": "ai-1",
+      "title": "AI Act - Risk Classification",
+      "regulation_type": "AI-Act",
+      "text": "Classify AI systems by risk level and apply proportionate obligations for high-risk applications including documentation and oversight."
+    },
+    {
+      "id": "ai-2",
+      "title": "AI Act - Transparency Requirements",
+      "regulation_type": "AI-Act",
+      "text": "Provide clear information when users interact with AI systems, including capabilities, limitations, and intended use."
+    },
+    {
+      "id": "ai-3",
+      "title": "AI Act - Data Governance for Training Data",
+      "regulation_type": "AI-Act",
+      "text": "Ensure training datasets are documented, representative, and include measures to mitigate bias and data quality issues."
+    },
+    {
+      "id": "ai-4",
+      "title": "AI Act - Human Oversight",
+      "regulation_type": "AI-Act",
+      "text": "Implement human oversight measures for high-risk AI systems to prevent or correct automated decisions."
+    },
+    {
+      "id": "ai-5",
+      "title": "AI Act - Robustness & Accuracy",
+      "regulation_type": "AI-Act",
+      "text": "Demonstrate the robustness, accuracy, and resilience of AI systems through testing, validation, and monitoring."
+    },
+    {
+      "id": "ai-6",
+      "title": "AI Act - Incident Reporting for AI Systems",
+      "regulation_type": "AI-Act",
+      "text": "Report AI-related incidents and malfunctions that lead to harm or significant risks to relevant authorities per obligations."
+    },
+    {
+      "id": "ai-7",
+      "title": "AI Act - Documentation & Recordkeeping",
+      "regulation_type": "AI-Act",
+      "text": "Maintain technical documentation, risk assessments, and logs to demonstrate compliance with AI regulatory requirements."
+    },
+    {
+      "id": "ai-8",
+      "title": "AI Act - Bias Mitigation",
+      "regulation_type": "AI-Act",
+      "text": "Implement measures to detect, monitor, and mitigate bias in AI models to avoid discriminatory outcomes."
+    },
+    {
+      "id": "ai-9",
+      "title": "AI Act - Security of AI Systems",
+      "regulation_type": "AI-Act",
+      "text": "Protect AI model integrity, training data, and operational infrastructure from tampering and unauthorized access."
+    },
+    {
+      "id": "ai-10",
+      "title": "AI Act - User Consent for High-Risk AI",
+      "regulation_type": "AI-Act",
+      "text": "Obtain informed consent or explicit notification when individuals are subjected to high-risk automated decision-making."
+    },
+    {
+      "id": "ai-11",
+      "title": "AI Act - Post-Market Monitoring",
+      "regulation_type": "AI-Act",
+      "text": "Implement continuous monitoring and reporting for deployed AI systems to detect emerging issues and performance drift."
+    },
+    {
+      "id": "ai-12",
+      "title": "AI Act - Model Versioning & Traceability",
+      "regulation_type": "AI-Act",
+      "text": "Maintain versioned records of models, training data, hyperparameters, and evaluation results for auditability."
+    },
+    {
+      "id": "ai-13",
+      "title": "AI Act - Human-Readable Documentation",
+      "regulation_type": "AI-Act",
+      "text": "Provide non-technical summaries of AI system purpose, limitations, and potential risks for stakeholders."
+    },
+    {
+      "id": "ai-14",
+      "title": "AI Act - Safety & Harm Prevention",
+      "regulation_type": "AI-Act",
+      "text": "Proactively identify potential harms from AI use cases and implement controls to eliminate or mitigate them."
+    },
+    {
+      "id": "ai-15",
+      "title": "AI Act - Access to Explanations",
+      "regulation_type": "AI-Act",
+      "text": "Where required, provide explanations of AI decisions sufficient for individuals to understand and challenge outcomes."
+    },
+    {
+      "id": "ai-16",
+      "title": "AI Act - Robust Data Provenance",
+      "regulation_type": "AI-Act",
+      "text": "Track data lineage and provenance used for model training to ensure quality and lawful sourcing."
+    },
+    {
+      "id": "ai-17",
+      "title": "AI Act - Model Risk Management",
+      "regulation_type": "AI-Act",
+      "text": "Implement a model risk management framework that includes validation, change control, and retirement procedures."
+    },
+    {
+      "id": "ai-18",
+      "title": "AI Act - Accessibility & Fairness Testing",
+      "regulation_type": "AI-Act",
+      "text": "Test AI systems for fairness and accessibility across diverse demographic groups and use cases."
+    },
+    {
+      "id": "ai-19",
+      "title": "AI Act - Third-Party Model Controls",
+      "regulation_type": "AI-Act",
+      "text": "When using third-party models, verify vendor assurances, licensing, data provenance, and security measures."
+    },
+    {
+      "id": "ai-20",
+      "title": "AI Act - Safety Reporting to Authorities",
+      "regulation_type": "AI-Act",
+      "text": "Report systemic safety issues or high-risk failures to designated oversight bodies as required by law."
+    },
+    {
+      "id": "fedramp-1",
+      "title": "FedRAMP - Authorization Documentation",
+      "regulation_type": "FedRAMP",
+      "text": "Maintain comprehensive documentation of controls, configurations, and diagrams to support FedRAMP authorization."
+    },
+    {
+      "id": "fedramp-2",
+      "title": "FedRAMP - Continuous Monitoring",
+      "regulation_type": "FedRAMP",
+      "text": "Implement continuous monitoring capabilities including vulnerability scanning, logging, and configuration checks."
+    },
+    {
+      "id": "fedramp-3",
+      "title": "FedRAMP - Role-Based Access",
+      "regulation_type": "FedRAMP",
+      "text": "Enforce role-based access control and least privilege consistent with federal requirements."
+    },
+    {
+      "id": "fedramp-4",
+      "title": "FedRAMP - Configuration Management & Baselines",
+      "regulation_type": "FedRAMP",
+      "text": "Adopt secure configuration baselines and manage deviations with approval processes and documentation."
+    },
+    {
+      "id": "fedramp-5",
+      "title": "FedRAMP - Incident Reporting to Agencies",
+      "regulation_type": "FedRAMP",
+      "text": "Report security incidents affecting federal data per FedRAMP timelines and agency requirements."
+    },
+    {
+      "id": "fedramp-6",
+      "title": "FedRAMP - Data Segregation for Tenants",
+      "regulation_type": "FedRAMP",
+      "text": "Ensure adequate tenant isolation and protections for federal customer data in multi-tenant environments."
+    },
+    {
+      "id": "fedramp-7",
+      "title": "FedRAMP - Continuous Authorization Evidence",
+      "regulation_type": "FedRAMP",
+      "text": "Provide ongoing evidence of control effectiveness and remediation actions to maintaining authorization."
+    },
+    {
+      "id": "fedramp-8",
+      "title": "FedRAMP - Encryption & Key Management",
+      "regulation_type": "FedRAMP",
+      "text": "Protect federal data with approved encryption mechanisms and documented key management processes."
+    },
+    {
+      "id": "fedramp-9",
+      "title": "FedRAMP - Personnel Security & Background Checks",
+      "regulation_type": "FedRAMP",
+      "text": "Perform personnel screening commensurate with access to federal systems and data."
+    },
+    {
+      "id": "fedramp-10",
+      "title": "FedRAMP - Supply Chain Risk Management",
+      "regulation_type": "FedRAMP",
+      "text": "Assess supply chain risks that could affect federal data and require vendor attestations and oversight."
+    },
+    {
+      "id": "cis-1",
+      "title": "CIS - Inventory & Control of Hardware Assets",
+      "regulation_type": "CIS",
+      "text": "Establish an inventory of hardware assets and actively manage them to prevent unauthorized devices."
+    },
+    {
+      "id": "cis-2",
+      "title": "CIS - Inventory & Control of Software Assets",
+      "regulation_type": "CIS",
+      "text": "Maintain an authoritative inventory of software and limit installation of unauthorized applications."
+    },
+    {
+      "id": "cis-3",
+      "title": "CIS - Secure Configurations for Hardware and Software",
+      "regulation_type": "CIS",
+      "text": "Apply secure configurations and hardening guides for all systems and applications."
+    },
+    {
+      "id": "cis-4",
+      "title": "CIS - Continuous Vulnerability Management",
+      "regulation_type": "CIS",
+      "text": "Continuously discover, prioritize, and remediate vulnerabilities based on risk."
+    },
+    {
+      "id": "cis-5",
+      "title": "CIS - Controlled Use of Administrative Privileges",
+      "regulation_type": "CIS",
+      "text": "Manage and monitor administrative accounts to prevent misuse and privilege abuse."
+    },
+    {
+      "id": "cis-6",
+      "title": "CIS - Maintenance, Monitoring & Analysis of Audit Logs",
+      "regulation_type": "CIS",
+      "text": "Collect and analyze audit logs to detect suspicious activity and support investigations."
+    },
+    {
+      "id": "cis-7",
+      "title": "CIS - Email & Web Browser Protections",
+      "regulation_type": "CIS",
+      "text": "Harden email and browser configurations and deploy protections against common web-based threats."
+    },
+    {
+      "id": "cis-8",
+      "title": "CIS - Malware Defenses",
+      "regulation_type": "CIS",
+      "text": "Deploy anti-malware solutions and define response procedures for detected infections."
+    },
+    {
+      "id": "cis-9",
+      "title": "CIS - Limitation & Control of Network Ports",
+      "regulation_type": "CIS",
+      "text": "Limit open ports and services to those required and document exceptions with compensating controls."
+    },
+    {
+      "id": "cis-10",
+      "title": "CIS - Data Recovery Capability",
+      "regulation_type": "CIS",
+      "text": "Implement and test backup and recovery mechanisms to ensure data availability after incidents."
+    },
+    {
+      "id": "cis-11",
+      "title": "CIS - Secure Configuration for Network Devices",
+      "regulation_type": "CIS",
+      "text": "Harden routers, switches, and firewalls with secure management access and change control."
+    },
+    {
+      "id": "cis-12",
+      "title": "CIS - Boundary Defense",
+      "regulation_type": "CIS",
+      "text": "Implement layered boundary defenses and secure network perimeters to detect and block attacks."
+    },
+    {
+      "id": "cis-13",
+      "title": "CIS - Data Protection",
+      "regulation_type": "CIS",
+      "text": "Discover and protect sensitive data in storage, transit, and processing with encryption and DLP."
+    },
+    {
+      "id": "cis-14",
+      "title": "CIS - Controlled Access Based on Need to Know",
+      "regulation_type": "CIS",
+      "text": "Enforce access decisions based on job responsibilities and least privilege."
+    },
+    {
+      "id": "cis-15",
+      "title": "CIS - Wireless Access Control",
+      "regulation_type": "CIS",
+      "text": "Protect wireless networks with strong encryption, segmentation, and monitoring for rogue APs."
+    },
+    {
+      "id": "cis-16",
+      "title": "CIS - Data Classification",
+      "regulation_type": "CIS",
+      "text": "Classify data assets and apply handling requirements to protect confidentiality and integrity."
+    },
+    {
+      "id": "cis-17",
+      "title": "CIS - Incident Response Planning",
+      "regulation_type": "CIS",
+      "text": "Create and practice incident response playbooks to ensure timely containment and recovery."
+    },
+    {
+      "id": "cis-18",
+      "title": "CIS - Application Software Security",
+      "regulation_type": "CIS",
+      "text": "Integrate security testing and code review into the SDLC to reduce application vulnerabilities."
+    },
+    {
+      "id": "cis-19",
+      "title": "CIS - Penetration Testing",
+      "regulation_type": "CIS",
+      "text": "Perform penetration tests to identify exploitable weaknesses and remediate based on risk."
+    },
+    {
+      "id": "cis-20",
+      "title": "CIS - Vulnerability Remediation SLAs",
+      "regulation_type": "CIS",
+      "text": "Define SLAs for remediation of vulnerabilities by severity and track compliance."
+    },
+    {
+      "id": "sox-1",
+      "title": "SOX - Financial Controls Documentation",
+      "regulation_type": "SOX",
+      "text": "Document internal controls over financial reporting and maintain evidence to support SOX compliance."
+    },
+    {
+      "id": "sox-2",
+      "title": "SOX - Segregation of Duties for Financial Systems",
+      "regulation_type": "SOX",
+      "text": "Separate duties for authorization, recording, and custody to reduce risk of fraud in financial reporting."
+    },
+    {
+      "id": "sox-3",
+      "title": "SOX - Change Controls for Financial Applications",
+      "regulation_type": "SOX",
+      "text": "Control changes to financial systems with approvals, testing, and audit trails to ensure validity of reports."
+    },
+    {
+      "id": "sox-4",
+      "title": "SOX - Access Controls to Financial Data",
+      "regulation_type": "SOX",
+      "text": "Restrict access to financial systems and logs to authorized personnel with periodic recertification."
+    },
+    {
+      "id": "sox-5",
+      "title": "SOX - Audit Trail Preservation",
+      "regulation_type": "SOX",
+      "text": "Preserve transaction logs and evidence to support audited financial statements and investigations."
+    },
+    {
+      "id": "sox-6",
+      "title": "SOX - CFO & CEO Sign-Off Procedures",
+      "regulation_type": "SOX",
+      "text": "Establish processes for executive attestation on internal control effectiveness and financial disclosures."
+    },
+    {
+      "id": "sox-7",
+      "title": "SOX - Financial Reporting SLA",
+      "regulation_type": "SOX",
+      "text": "Define timelines and responsibilities for producing accurate financial reports and disclosures."
+    },
+    {
+      "id": "sox-8",
+      "title": "SOX - Reconciliation Controls",
+      "regulation_type": "SOX",
+      "text": "Implement automated and manual reconciliation controls to verify financial balances and transactions."
+    },
+    {
+      "id": "sox-9",
+      "title": "SOX - Change Monitoring for Key Financial Processes",
+      "regulation_type": "SOX",
+      "text": "Monitor changes to critical financial workflows and system configurations affecting reports."
+    },
+    {
+      "id": "sox-10",
+      "title": "SOX - Third-Party Financial Data Validation",
+      "regulation_type": "SOX",
+      "text": "Validate the integrity of financial data provided by third parties used in reporting processes."
+    },
+    {
+      "id": "dataresidency-1",
+      "title": "Data Residency - Location Controls",
+      "regulation_type": "DataResidency",
+      "text": "Ensure data storage and processing locations comply with residency laws and contractual requirements."
+    },
+    {
+      "id": "dataresidency-2",
+      "title": "Data Residency - Cross-Border Transfer Policies",
+      "regulation_type": "DataResidency",
+      "text": "Establish approved mechanisms and documentation for transferring data across national borders."
+    },
+    {
+      "id": "dataresidency-3",
+      "title": "Data Residency - Local Law Monitoring",
+      "regulation_type": "DataResidency",
+      "text": "Continuously monitor changes in local data protection and residency laws to maintain compliance."
+    },
+    {
+      "id": "dataresidency-4",
+      "title": "Data Residency - Customer Residency Options",
+      "regulation_type": "DataResidency",
+      "text": "Offer customers options to store and process data within specified jurisdictions when required."
+    },
+    {
+      "id": "dataresidency-5",
+      "title": "Data Residency - Access Controls by Geography",
+      "regulation_type": "DataResidency",
+      "text": "Enforce access restrictions based on geographic rules and restrict export of data outside allowed regions."
+    },
+    {
+      "id": "dataresidency-6",
+      "title": "Data Residency - Encryption for Cross-Border Data",
+      "regulation_type": "DataResidency",
+      "text": "Encrypt data in transit and at rest when crossing borders to meet local protection standards."
+    },
+    {
+      "id": "dataresidency-7",
+      "title": "Data Residency - Local Data Subject Requests",
+      "regulation_type": "DataResidency",
+      "text": "Handle data subject requests in accordance with local laws and provide local contact points where necessary."
+    },
+    {
+      "id": "dataresidency-8",
+      "title": "Data Residency - Contractual Jurisdiction Clauses",
+      "regulation_type": "DataResidency",
+      "text": "Include clauses in contracts specifying governing law and obligations for data handling by location."
+    },
+    {
+      "id": "dataresidency-9",
+      "title": "Data Residency - Local Backup Requirements",
+      "regulation_type": "DataResidency",
+      "text": "Ensure backups comply with residency requirements, including local redundancy when mandated."
+    },
+    {
+      "id": "dataresidency-10",
+      "title": "Data Residency - Local Audit Cooperation",
+      "regulation_type": "DataResidency",
+      "text": "Cooperate with local regulators and provide evidence of compliance for residency-related obligations."
+    },
+    {
+      "id": "privacy-1",
+      "title": "Privacy - Global Privacy Policy",
+      "regulation_type": "Privacy",
+      "text": "Publish a global privacy policy that outlines data handling practices, rights, and points of contact."
+    },
+    {
+      "id": "privacy-2",
+      "title": "Privacy - Cross-Regulation Mapping",
+      "regulation_type": "Privacy",
+      "text": "Map controls to multiple privacy regimes to demonstrate coverage across GDPR, CCPA, and local laws."
+    },
+    {
+      "id": "privacy-3",
+      "title": "Privacy - Consent Records Retention",
+      "regulation_type": "Privacy",
+      "text": "Retain records of consents and preferences for auditability and to honor withdrawals."
+    },
+    {
+      "id": "privacy-4",
+      "title": "Privacy - Privacy Impact Metrics",
+      "regulation_type": "Privacy",
+      "text": "Define metrics to measure privacy risks, DPIA outcomes, and remediation effectiveness."
+    },
+    {
+      "id": "privacy-5",
+      "title": "Privacy - Cross-Border Privacy Notices",
+      "regulation_type": "Privacy",
+      "text": "Tailor privacy notices to local legal requirements for international audiences and customers."
+    },
+    {
+      "id": "privacy-6",
+      "title": "Privacy - Data Subject Request SLAs",
+      "regulation_type": "Privacy",
+      "text": "Define SLAs for responding to data subject requests and track compliance with legal timelines."
+    },
+    {
+      "id": "privacy-7",
+      "title": "Privacy - Privacy Governance Board",
+      "regulation_type": "Privacy",
+      "text": "Establish governance to approve DPIAs, privacy policies, and cross-functional data usage requests."
+    },
+    {
+      "id": "privacy-8",
+      "title": "Privacy - Privacy by Default Settings",
+      "regulation_type": "Privacy",
+      "text": "Set privacy-preserving defaults in products to minimize data collection and sharing without user action."
+    },
+    {
+      "id": "privacy-9",
+      "title": "Privacy - Data Subject Verification",
+      "regulation_type": "Privacy",
+      "text": "Implement robust identity verification for requestors to prevent unauthorized disclosure of personal data."
+    },
+    {
+      "id": "privacy-10",
+      "title": "Privacy - Cross-Functional Privacy Training",
+      "regulation_type": "Privacy",
+      "text": "Provide role-based privacy training for product, engineering, legal, and customer-facing teams."
+    },
+    {
+      "id": "wcag-1",
+      "title": "WCAG - Accessibility Policy",
+      "regulation_type": "WCAG",
+      "text": "Adopt an accessibility policy aligned to WCAG 2.1 standards to ensure inclusive product design and content."
+    },
+    {
+      "id": "wcag-2",
+      "title": "WCAG - Accessible Design Reviews",
+      "regulation_type": "WCAG",
+      "text": "Conduct accessibility reviews during design and development phases to remediate barriers early."
+    },
+    {
+      "id": "wcag-3",
+      "title": "WCAG - Keyboard Navigation Support",
+      "regulation_type": "WCAG",
+      "text": "Ensure interfaces are fully operable by keyboard without requiring pointer devices for core functions."
+    },
+    {
+      "id": "wcag-4",
+      "title": "WCAG - Text Alternatives",
+      "regulation_type": "WCAG",
+      "text": "Provide text alternatives for non-text content such as images, charts, and media to support assistive technologies."
+    },
+    {
+      "id": "wcag-5",
+      "title": "WCAG - Color Contrast Requirements",
+      "regulation_type": "WCAG",
+      "text": "Design UI elements with sufficient color contrast to improve readability for visually impaired users."
+    },
+    {
+      "id": "wcag-6",
+      "title": "WCAG - Accessible Forms",
+      "regulation_type": "WCAG",
+      "text": "Label form fields clearly and use semantic markup to help screen readers and assistive tools."
+    },
+    {
+      "id": "wcag-7",
+      "title": "WCAG - Captioning & Transcripts",
+      "regulation_type": "WCAG",
+      "text": "Provide captions for videos and transcripts for audio content to support hearing-impaired users."
+    },
+    {
+      "id": "wcag-8",
+      "title": "WCAG - Accessibility Testing",
+      "regulation_type": "WCAG",
+      "text": "Incorporate automated and manual accessibility testing including screen reader validation."
+    },
+    {
+      "id": "wcag-9",
+      "title": "WCAG - Remediation SLAs",
+      "regulation_type": "WCAG",
+      "text": "Define target timelines for fixing critical accessibility defects discovered in production or testing."
+    },
+    {
+      "id": "wcag-10",
+      "title": "WCAG - Accessibility Statement",
+      "regulation_type": "WCAG",
+      "text": "Publish an accessibility statement describing compliance level, known issues, and contact points for feedback."
+    },
+    {
+      "id": "esg-1",
+      "title": "ESG - Environmental Data Reporting",
+      "regulation_type": "ESG",
+      "text": "Collect and report environmental metrics such as energy usage, GHG emissions, and sustainability initiatives."
+    },
+    {
+      "id": "esg-2",
+      "title": "ESG - Supply Chain Sustainability",
+      "regulation_type": "ESG",
+      "text": "Assess vendor sustainability practices and prioritize suppliers with aligned environmental policies."
+    },
+    {
+      "id": "esg-3",
+      "title": "ESG - Governance Transparency",
+      "regulation_type": "ESG",
+      "text": "Publish governance structures, board diversity, and anti-corruption policies to demonstrate ethical governance."
+    },
+    {
+      "id": "esg-4",
+      "title": "ESG - Social Impact Monitoring",
+      "regulation_type": "ESG",
+      "text": "Track social impact metrics such as labor practices, safety, and community engagement across operations."
+    },
+    {
+      "id": "esg-5",
+      "title": "ESG - Regulatory ESG Compliance",
+      "regulation_type": "ESG",
+      "text": "Monitor and comply with regional ESG reporting requirements and regulatory disclosures."
+    },
+    {
+      "id": "esg-6",
+      "title": "ESG - Internal ESG Policies",
+      "regulation_type": "ESG",
+      "text": "Maintain internal policies for environmental, social, and governance practices with assigned ownership."
+    },
+    {
+      "id": "esg-7",
+      "title": "ESG - Data Integrity for ESG Metrics",
+      "regulation_type": "ESG",
+      "text": "Ensure ESG data sources are audited and verified to prevent misreporting or greenwashing."
+    },
+    {
+      "id": "esg-8",
+      "title": "ESG - Stakeholder Disclosure",
+      "regulation_type": "ESG",
+      "text": "Disclose ESG-related risks, targets, and progress to stakeholders in regular reports."
+    },
+    {
+      "id": "esg-9",
+      "title": "ESG - Carbon Reduction Targets",
+      "regulation_type": "ESG",
+      "text": "Set measurable carbon reduction targets and monitor progress with actionable plans."
+    },
+    {
+      "id": "esg-10",
+      "title": "ESG - Responsible Investment Policies",
+      "regulation_type": "ESG",
+      "text": "Incorporate ESG criteria into investment decisions and vendor selection processes."
+    },
+    {
+      "id": "incident-1",
+      "title": "Incident Response - Playbook Library",
+      "regulation_type": "IncidentResponse",
+      "text": "Maintain playbooks for common incident types covering detection, containment, eradication, and recovery steps."
+    },
+    {
+      "id": "incident-2",
+      "title": "Incident Response - Forensic Readiness",
+      "regulation_type": "IncidentResponse",
+      "text": "Prepare evidence collection procedures to preserve chain of custody and enable effective forensic analysis."
+    },
+    {
+      "id": "incident-3",
+      "title": "Incident Response - Tabletop Exercises",
+      "regulation_type": "IncidentResponse",
+      "text": "Run regular tabletop exercises to validate response plans and cross-team coordination during incidents."
+    },
+    {
+      "id": "incident-4",
+      "title": "Incident Response - Communication Plans",
+      "regulation_type": "IncidentResponse",
+      "text": "Prepare internal and external communication templates and escalation paths for incident notifications."
+    },
+    {
+      "id": "incident-5",
+      "title": "Incident Response - Incident Triage",
+      "regulation_type": "IncidentResponse",
+      "text": "Implement triage criteria to prioritize incident response based on impact, scope, and sensitivity of affected data."
+    },
+    {
+      "id": "incident-6",
+      "title": "Incident Response - Evidence Retention",
+      "regulation_type": "IncidentResponse",
+      "text": "Retain relevant logs and artifacts for investigation while respecting privacy and retention policies."
+    },
+    {
+      "id": "incident-7",
+      "title": "Incident Response - Post-Incident Review",
+      "regulation_type": "IncidentResponse",
+      "text": "Conduct post-incident reviews to identify root causes and implement corrective actions to prevent recurrence."
+    },
+    {
+      "id": "incident-8",
+      "title": "Incident Response - External Notification Procedures",
+      "regulation_type": "IncidentResponse",
+      "text": "Define criteria and processes for notifying regulators, customers, and partners when incidents affect them."
+    },
+    {
+      "id": "incident-9",
+      "title": "Incident Response - Incident Logging & Tracking",
+      "regulation_type": "IncidentResponse",
+      "text": "Log incident details, actions taken, and timelines in a central incident management system for traceability."
+    },
+    {
+      "id": "incident-10",
+      "title": "Incident Response - Retainer with Forensics Provider",
+      "regulation_type": "IncidentResponse",
+      "text": "Establish relationships with external forensics and legal advisors to accelerate response to complex incidents."
+    },
+    {
+      "id": "gdpr-51",
+      "title": "GDPR - Transparency Logs for Automated Processing",
+      "regulation_type": "GDPR",
+      "text": "Maintain logs documenting automated processing activities and decisions to support transparency and audits."
+    },
+    {
+      "id": "gdpr-52",
+      "title": "GDPR - Cross-Functional DPIA Ownership",
+      "regulation_type": "GDPR",
+      "text": "Assign cross-functional owners for DPIAs to ensure operational, legal, and technical risks are addressed."
+    },
+    {
+      "id": "gdpr-53",
+      "title": "GDPR - Special Categories Consent Handling",
+      "regulation_type": "GDPR",
+      "text": "Obtain explicit consent with heightened protections when processing special category personal data."
+    },
+    {
+      "id": "gdpr-54",
+      "title": "GDPR - Vendor Privacy Assessments",
+      "regulation_type": "GDPR",
+      "text": "Assess vendor privacy practices and data handling to ensure alignment with controller obligations."
+    },
+    {
+      "id": "gdpr-55",
+      "title": "GDPR - Privacy Metrics & KPIs",
+      "regulation_type": "GDPR",
+      "text": "Track metrics such as DPIA completion rate, response times, and incidents to measure privacy program health."
+    },
+    {
+      "id": "gdpr-56",
+      "title": "GDPR - Data Subject Consent Granularity",
+      "regulation_type": "GDPR",
+      "text": "Offer granular consent options and record purpose-specific consent for different processing activities."
+    },
+    {
+      "id": "gdpr-57",
+      "title": "GDPR - Log Anonymization for Analytics",
+      "regulation_type": "GDPR",
+      "text": "Anonymize or pseudonymize logs used for analytics to reduce privacy risks while enabling insights."
+    },
+    {
+      "id": "gdpr-58",
+      "title": "GDPR - Local Representative for Non-EU Controllers",
+      "regulation_type": "GDPR",
+      "text": "Non-EU controllers must appoint an EU representative when required by GDPR to act as a point of contact."
+    },
+    {
+      "id": "gdpr-59",
+      "title": "GDPR - Accuracy Correction Workflows",
+      "regulation_type": "GDPR",
+      "text": "Implement workflows to correct inaccurate personal data and notify relevant processors and recipients."
+    },
+    {
+      "id": "gdpr-60",
+      "title": "GDPR - Special Purpose Limitation",
+      "regulation_type": "GDPR",
+      "text": "Processing must be limited to the purpose specified at collection and re-use requires lawful basis and notification."
+    },
+    {
+      "id": "iso27001-51",
+      "title": "ISO27001 - Cloud Security Governance",
+      "regulation_type": "ISO27001",
+      "text": "Govern cloud usage with defined responsibilities, secure configurations, and continuous monitoring for cloud services."
+    },
+    {
+      "id": "iso27001-52",
+      "title": "ISO27001 - API Security Controls",
+      "regulation_type": "ISO27001",
+      "text": "Enforce authentication, rate limiting, and input validation for APIs and document allowed integrations."
+    },
+    {
+      "id": "iso27001-53",
+      "title": "ISO27001 - Secure Secrets Management",
+      "regulation_type": "ISO27001",
+      "text": "Store secrets in managed stores, rotate them regularly, and restrict access via IAM policies."
+    },
+    {
+      "id": "iso27001-54",
+      "title": "ISO27001 - Container & Orchestration Security",
+      "regulation_type": "ISO27001",
+      "text": "Harden container images, enforce runtime policies, and scan images for vulnerabilities and secrets."
+    },
+    {
+      "id": "iso27001-55",
+      "title": "ISO27001 - Application Dependency Management",
+      "regulation_type": "ISO27001",
+      "text": "Track and patch third-party libraries and dependencies used by applications to mitigate supply chain risks."
+    },
+    {
+      "id": "iso27001-56",
+      "title": "ISO27001 - Data Classification Automation",
+      "regulation_type": "ISO27001",
+      "text": "Use automated discovery tools to classify data and enforce handling rules across repositories."
+    },
+    {
+      "id": "iso27001-57",
+      "title": "ISO27001 - SSO & Federation Controls",
+      "regulation_type": "ISO27001",
+      "text": "Implement single sign-on with federated identity providers and enforce strict trust and assertion validation."
+    },
+    {
+      "id": "iso27001-58",
+      "title": "ISO27001 - DevSecOps Integration",
+      "regulation_type": "ISO27001",
+      "text": "Embed security checks into CI/CD pipelines, including SAST, DAST, and dependency scanning."
+    },
+    {
+      "id": "iso27001-59",
+      "title": "ISO27001 - Business Continuity Communication",
+      "regulation_type": "ISO27001",
+      "text": "Maintain stakeholder communication plans within BCP to ensure clear direction during major incidents."
+    },
+    {
+      "id": "iso27001-60",
+      "title": "ISO27001 - Insider Threat Program",
+      "regulation_type": "ISO27001",
+      "text": "Implement policies and monitoring to detect and mitigate risks posed by insider threats."
+    },
+    {
+      "id": "soc2-41",
+      "title": "SOC2 - Customer Data Segmentation",
+      "regulation_type": "SOC2",
+      "text": "Ensure customer data is segregated logically and access is enforced per customer entitlements."
+    },
+    {
+      "id": "soc2-42",
+      "title": "SOC2 - Customer-Facing Security SLA",
+      "regulation_type": "SOC2",
+      "text": "Publish security-related SLAs for customers outlining uptime, incident notification timelines, and responsibilities."
+    },
+    {
+      "id": "soc2-43",
+      "title": "SOC2 - Secure Customer Onboarding",
+      "regulation_type": "SOC2",
+      "text": "Verify identity and permissions during customer onboarding and ensure data import processes validate formats and integrity."
+    },
+    {
+      "id": "soc2-44",
+      "title": "SOC2 - Customer Data Export Controls",
+      "regulation_type": "SOC2",
+      "text": "Control and log exports of customer data and apply rate limiting and verification to large exports."
+    },
+    {
+      "id": "soc2-45",
+      "title": "SOC2 - Service Decommissioning Procedures",
+      "regulation_type": "SOC2",
+      "text": "Safely retire services with data migration, deletion, and customer notification processes documented."
+    },
+    {
+      "id": "soc2-46",
+      "title": "SOC2 - Customer Incident Communication",
+      "regulation_type": "SOC2",
+      "text": "Notify affected customers of incidents promptly with remediation steps and status updates."
+    },
+    {
+      "id": "soc2-47",
+      "title": "SOC2 - Customer Access Logging",
+      "regulation_type": "SOC2",
+      "text": "Log customer administrative actions and provide auditing capabilities to customers where contractually required."
+    },
+    {
+      "id": "soc2-48",
+      "title": "SOC2 - Data Export Encryption",
+      "regulation_type": "SOC2",
+      "text": "Encrypt exported customer data in transit and at rest and verify key handling procedures."
+    },
+    {
+      "id": "soc2-49",
+      "title": "SOC2 - Customer Data Residency Options",
+      "regulation_type": "SOC2",
+      "text": "Offer residency options for customer data storage and processing to meet contractual and legal needs."
+    },
+    {
+      "id": "soc2-50",
+      "title": "SOC2 - Customer Configuration Controls",
+      "regulation_type": "SOC2",
+      "text": "Allow customers to configure security settings within defined boundaries and validate configurations for safety."
+    },
+    {
+      "id": "hipaa-21",
+      "title": "HIPAA - Encryption Key Access Controls",
+      "regulation_type": "HIPAA",
+      "text": "Implement strict access controls for keys protecting PHI and log administrative usage."
+    },
+    {
+      "id": "hipaa-22",
+      "title": "HIPAA - Minimal PHI Access for Developers",
+      "regulation_type": "HIPAA",
+      "text": "Prevent developers from accessing production PHI except via masked or anonymized test data."
+    },
+    {
+      "id": "hipaa-23",
+      "title": "HIPAA - PHI Disclosure Accounting",
+      "regulation_type": "HIPAA",
+      "text": "Maintain records of disclosures of PHI for patients requesting an accounting of disclosures."
+    },
+    {
+      "id": "hipaa-24",
+      "title": "HIPAA - Secure Telehealth Controls",
+      "regulation_type": "HIPAA",
+      "text": "Apply encryption and privacy protections for telehealth sessions and ensure secure patient authentication."
+    },
+    {
+      "id": "hipaa-25",
+      "title": "HIPAA - PHI De-Identification Review",
+      "regulation_type": "HIPAA",
+      "text": "Validate de-identification methods and document the process used to remove PHI identifiers."
+    },
+    {
+      "id": "hipaa-26",
+      "title": "HIPAA - Patient Access Provisioning",
+      "regulation_type": "HIPAA",
+      "text": "Provide secure patient access portals and authentication for viewing health records and disclosures."
+    },
+    {
+      "id": "hipaa-27",
+      "title": "HIPAA - Logging of PHI Access by Role",
+      "regulation_type": "HIPAA",
+      "text": "Log PHI access events with user, role, reason, and context for audit purposes."
+    },
+    {
+      "id": "hipaa-28",
+      "title": "HIPAA - PHI Retention Schedules",
+      "regulation_type": "HIPAA",
+      "text": "Define retention periods for PHI consistent with legal, medical, and business requirements."
+    },
+    {
+      "id": "hipaa-29",
+      "title": "HIPAA - Business Associate Risk Assessment",
+      "regulation_type": "HIPAA",
+      "text": "Perform security risk assessments of business associates that handle PHI and enforce BAAs."
+    },
+    {
+      "id": "hipaa-30",
+      "title": "HIPAA - Emergency Access to PHI",
+      "regulation_type": "HIPAA",
+      "text": "Implement emergency access procedures to provide timely PHI access while maintaining audit trails."
+    },
+    {
+      "id": "pci-21",
+      "title": "PCI-DSS - Continuous Monitoring of CDE",
+      "regulation_type": "PCI-DSS",
+      "text": "Continuously monitor the CDE for unauthorized activity, changes, and anomalous behavior."
+    },
+    {
+      "id": "pci-22",
+      "title": "PCI-DSS - Approved Scanning Vendors",
+      "regulation_type": "PCI-DSS",
+      "text": "Use ASVs for external vulnerability scanning where required and remediate findings in a timely manner."
+    },
+    {
+      "id": "pci-23",
+      "title": "PCI-DSS - Secure Payment Integrations",
+      "regulation_type": "PCI-DSS",
+      "text": "Use tokenized or hosted payment integrations to reduce exposure of cardholder data in your systems."
+    },
+    {
+      "id": "pci-24",
+      "title": "PCI-DSS - Logging of Payment Events",
+      "regulation_type": "PCI-DSS",
+      "text": "Log payment authorization, capture, and refund events with sufficient details for investigation."
+    },
+    {
+      "id": "pci-25",
+      "title": "PCI-DSS - Role-Based Payment Access",
+      "regulation_type": "PCI-DSS",
+      "text": "Restrict payment system access by role and enforce least privilege for payment operations."
+    },
+    {
+      "id": "pci-26",
+      "title": "PCI-DSS - Card Data Access Approval",
+      "regulation_type": "PCI-DSS",
+      "text": "Implement formal approvals before granting access to systems containing cardholder data."
+    },
+    {
+      "id": "pci-27",
+      "title": "PCI-DSS - Payment Data Masking",
+      "regulation_type": "PCI-DSS",
+      "text": "Mask PANs and sensitive fields in UI and logs unless explicitly required for business operations."
+    },
+    {
+      "id": "pci-28",
+      "title": "PCI-DSS - Endpoint Hardening for Payment Terminals",
+      "regulation_type": "PCI-DSS",
+      "text": "Harden payment terminals and point-of-sale devices with tamper detection and secure boot."
+    },
+    {
+      "id": "pci-29",
+      "title": "PCI-DSS - Incident Response for Cardholder Data",
+      "regulation_type": "PCI-DSS",
+      "text": "Include containment, forensic collection, and notification actions specific to cardholder data breaches."
+    },
+    {
+      "id": "pci-30",
+      "title": "PCI-DSS - Periodic Security Assessments",
+      "regulation_type": "PCI-DSS",
+      "text": "Schedule and document periodic security assessments and validation of controls in the payment environment."
+    },
+    {
+      "id": "nist-26",
+      "title": "NIST - Supply Chain Integrity",
+      "regulation_type": "NIST",
+      "text": "Validate integrity of third-party components and firmware to reduce risk from compromised supply chains."
+    },
+    {
+      "id": "nist-27",
+      "title": "NIST - Role-Based Access Controls",
+      "regulation_type": "NIST",
+      "text": "Implement RBAC with documented role definitions, approval workflows, and periodic access reviews."
+    },
+    {
+      "id": "nist-28",
+      "title": "NIST - Log Aggregation & Retention",
+      "regulation_type": "NIST",
+      "text": "Aggregate logs centrally with immutable storage and retain them according to retention requirements."
+    },
+    {
+      "id": "nist-29",
+      "title": "NIST - Trusted Platform Management",
+      "regulation_type": "NIST",
+      "text": "Use trusted computing features and firmware validation to secure server and endpoint platforms."
+    },
+    {
+      "id": "nist-30",
+      "title": "NIST - Privacy Engineering Practices",
+      "regulation_type": "NIST",
+      "text": "Integrate privacy engineering into lifecycle activities including design, testing, and operations."
+    },
+    {
+      "id": "supply-21",
+      "title": "SupplyChain - Vendor SLA Security Clauses",
+      "regulation_type": "SupplyChain",
+      "text": "Embed security SLAs into vendor contracts requiring minimum service levels, monitoring, and remediation timelines."
+    },
+    {
+      "id": "supply-22",
+      "title": "SupplyChain - Vendor Business Continuity",
+      "regulation_type": "SupplyChain",
+      "text": "Require vendors to maintain business continuity plans and provide evidence of periodic testing."
+    },
+    {
+      "id": "supply-23",
+      "title": "SupplyChain - Vendor Cyber Insurance Requirements",
+      "regulation_type": "SupplyChain",
+      "text": "Consider requiring cyber insurance coverage for high-risk vendors to share risk from breaches."
+    },
+    {
+      "id": "supply-24",
+      "title": "SupplyChain - Vendor Background Screening",
+      "regulation_type": "SupplyChain",
+      "text": "Perform background screening on vendor personnel with elevated access to sensitive systems or data."
+    },
+    {
+      "id": "supply-25",
+      "title": "SupplyChain - Onsite Vendor Assessments",
+      "regulation_type": "SupplyChain",
+      "text": "Conduct onsite audits for critical vendors where remote assessments do not provide sufficient assurance."
+    },
+    {
+      "id": "supply-26",
+      "title": "SupplyChain - Vendor Change Management",
+      "regulation_type": "SupplyChain",
+      "text": "Require vendors to notify of major changes that could impact security posture or service delivery."
+    },
+    {
+      "id": "supply-27",
+      "title": "SupplyChain - Vendor Access Timeboxing",
+      "regulation_type": "SupplyChain",
+      "text": "Limit vendor access to systems to defined windows and revoke access when tasks complete."
+    },
+    {
+      "id": "supply-28",
+      "title": "SupplyChain - Vendor Data Encryption",
+      "regulation_type": "SupplyChain",
+      "text": "Require vendors to encrypt sensitive data both at rest and in transit according to organizational standards."
+    },
+    {
+      "id": "supply-29",
+      "title": "SupplyChain - Vendor Security Roadmaps",
+      "regulation_type": "SupplyChain",
+      "text": "Request vendor security roadmaps to assess planned improvements and long-term alignment with requirements."
+    },
+    {
+      "id": "supply-30",
+      "title": "SupplyChain - Vendor Incident Exercise Inclusion",
+      "regulation_type": "SupplyChain",
+      "text": "Include vendors in incident response exercises to validate cross-organization coordination."
+    },
+    {
+      "id": "ccpa-11",
+      "title": "CCPA - Service Provider Contract Controls",
+      "regulation_type": "CCPA",
+      "text": "Contracts with service providers must prohibit using personal information for unrelated purposes and require security safeguards."
+    },
+    {
+      "id": "ccpa-12",
+      "title": "CCPA - Data Sale Inventory",
+      "regulation_type": "CCPA",
+      "text": "Maintain an inventory of data sold or shared for targeted advertising or other monetization purposes."
+    },
+    {
+      "id": "ccpa-13",
+      "title": "CCPA - Do Not Sell Signal Handling",
+      "regulation_type": "CCPA",
+      "text": "Honor browser or device-level do-not-sell signals and ensure mechanisms propagate across systems."
+    },
+    {
+      "id": "ccpa-14",
+      "title": "CCPA - Verification for Deletion Requests",
+      "regulation_type": "CCPA",
+      "text": "Verify the identity of requestors seeking deletion to prevent fraudulent or malicious requests."
+    },
+    {
+      "id": "ccpa-15",
+      "title": "CCPA - Limited Use of Sensitive Personal Data",
+      "regulation_type": "CCPA",
+      "text": "Apply heightened protections and opt-in requirements when processing sensitive personal data categories."
+    },
+    {
+      "id": "ccpa-16",
+      "title": "CCPA - Consumer Data Portability",
+      "regulation_type": "CCPA",
+      "text": "Provide a machine-readable copy of consumer data upon verified request in a commonly used format."
+    },
+    {
+      "id": "ccpa-17",
+      "title": "CCPA - Employee Data Exceptions",
+      "regulation_type": "CCPA",
+      "text": "Recognize statutory exceptions for employee data but document retention and access controls appropriately."
+    },
+    {
+      "id": "ccpa-18",
+      "title": "CCPA - Marketing Preference Sync",
+      "regulation_type": "CCPA",
+      "text": "Synchronize opt-out preferences across marketing systems and channels to prevent unwanted outreach."
+    },
+    {
+      "id": "ccpa-19",
+      "title": "CCPA - Data Minimization for California Users",
+      "regulation_type": "CCPA",
+      "text": "Avoid collecting unnecessary personal information from California residents and justify collection purposes."
+    },
+    {
+      "id": "ccpa-20",
+      "title": "CCPA - CCPA Compliance Metrics",
+      "regulation_type": "CCPA",
+      "text": "Track and report metrics like request volumes, response times, and opt-out rates to support compliance."
+    },
+    {
+      "id": "ai-21",
+      "title": "AI-Act - Explainability Logging",
+      "regulation_type": "AI-Act",
+      "text": "Log model inputs, outputs, and explanation metadata to support requests for explanations and audits."
+    },
+    {
+      "id": "ai-22",
+      "title": "AI-Act - High-Risk Model Certification",
+      "regulation_type": "AI-Act",
+      "text": "For high-risk AI, maintain certification evidence and conduct external audits where required."
+    },
+    {
+      "id": "ai-23",
+      "title": "AI-Act - Safety Testing Before Deployment",
+      "regulation_type": "AI-Act",
+      "text": "Perform safety and bias tests in representative production-like environments prior to deployment."
+    },
+    {
+      "id": "ai-24",
+      "title": "AI-Act - User Consent for Personalized Outputs",
+      "regulation_type": "AI-Act",
+      "text": "Obtain consent when AI systems produce personalized or profiling-based outcomes impacting individuals."
+    },
+    {
+      "id": "ai-25",
+      "title": "AI-Act - Audit Trails for Model Changes",
+      "regulation_type": "AI-Act",
+      "text": "Keep auditable trails of model updates, training dataset changes, and parameter modifications."
+    },
+    {
+      "id": "ai-26",
+      "title": "AI-Act - Red-Team Testing",
+      "regulation_type": "AI-Act",
+      "text": "Conduct adversarial and red-team testing to identify failure modes and robustness weaknesses."
+    },
+    {
+      "id": "ai-27",
+      "title": "AI-Act - User Feedback Channels",
+      "regulation_type": "AI-Act",
+      "text": "Provide easy channels for users to report incorrect or harmful AI outputs and track remediation actions."
+    },
+    {
+      "id": "ai-28",
+      "title": "AI-Act - Model Explainability Standards",
+      "regulation_type": "AI-Act",
+      "text": "Adopt standardized explainability methods appropriate to model type and application risk."
+    },
+    {
+      "id": "ai-29",
+      "title": "AI-Act - Data Provenance for Synthetic Data",
+      "regulation_type": "AI-Act",
+      "text": "Document provenance, composition, and limitations of synthetic datasets used for training or testing."
+    },
+    {
+      "id": "ai-30",
+      "title": "AI-Act - Governance for Third-Party Models",
+      "regulation_type": "AI-Act",
+      "text": "Enforce governance over third-party models including usage policies, updates, and validation requirements."
+    },
+    {
+      "id": "fedramp-11",
+      "title": "FedRAMP - Continuous Vulnerability Management",
+      "regulation_type": "FedRAMP",
+      "text": "Prioritize and remediate vulnerabilities in a timely manner per federal expectations."
+    },
+    {
+      "id": "fedramp-12",
+      "title": "FedRAMP - Strong Identification & Authentication",
+      "regulation_type": "FedRAMP",
+      "text": "Use strong identity assurance and authentication methods for federal users and administrators."
+    },
+    {
+      "id": "fedramp-13",
+      "title": "FedRAMP - Federal Data Tagging",
+      "regulation_type": "FedRAMP",
+      "text": "Tag and track federal data assets to facilitate control mapping and incident response."
+    },
+    {
+      "id": "fedramp-14",
+      "title": "FedRAMP - Cloud Provider Responsibility Matrix",
+      "regulation_type": "FedRAMP",
+      "text": "Maintain clear responsibilities between cloud provider and customer for control implementation and evidence."
+    },
+    {
+      "id": "fedramp-15",
+      "title": "FedRAMP - Continuous Assessment Reporting",
+      "regulation_type": "FedRAMP",
+      "text": "Produce periodic assessment reports documenting controls, incidents, and remediation for agencies."
+    },
+    {
+      "id": "fedramp-16",
+      "title": "FedRAMP - Configuration Drift Detection",
+      "regulation_type": "FedRAMP",
+      "text": "Detect and remediate configuration drift that could undermine authorization posture."
+    },
+    {
+      "id": "fedramp-17",
+      "title": "FedRAMP - Controlled Unclassified Information (CUI) Protections",
+      "regulation_type": "FedRAMP",
+      "text": "Protect CUI with appropriate labeling, access controls, and encryption aligned to NIST SP 800-171 where applicable."
+    },
+    {
+      "id": "fedramp-18",
+      "title": "FedRAMP - Incident Cooperation with Federal CSIRT",
+      "regulation_type": "FedRAMP",
+      "text": "Coordinate incident response with federal CSIRTs and provide timely evidence and remediation details."
+    },
+    {
+      "id": "fedramp-19",
+      "title": "FedRAMP - Data Export Controls for Agencies",
+      "regulation_type": "FedRAMP",
+      "text": "Provide agencies tools and policies to control export and retention of federal data."
+    },
+    {
+      "id": "fedramp-20",
+      "title": "FedRAMP - Continuous Personnel Vetting",
+      "regulation_type": "FedRAMP",
+      "text": "Maintain personnel vetting and re-screening appropriate to access levels and federal sensitivity."
+    },
+    {
+      "id": "cis-21",
+      "title": "CIS - Secure Use of Cloud Services",
+      "regulation_type": "CIS",
+      "text": "Apply cloud security principles, least privilege, and monitoring to public and hybrid cloud services."
+    },
+    {
+      "id": "cis-22",
+      "title": "CIS - MFA for Privileged Access",
+      "regulation_type": "CIS",
+      "text": "Enforce MFA for all privileged accounts and critical access paths to reduce exposure to credential theft."
+    },
+    {
+      "id": "cis-23",
+      "title": "CIS - Network Segmentation Enforcement",
+      "regulation_type": "CIS",
+      "text": "Use segmentation to isolate sensitive workloads and apply micro-segmentation where possible."
+    },
+    {
+      "id": "cis-24",
+      "title": "CIS - Continuous Compliance Checks",
+      "regulation_type": "CIS",
+      "text": "Automate compliance checks for configurations and produce alerts for deviations from baselines."
+    },
+    {
+      "id": "cis-25",
+      "title": "CIS - Identity Governance",
+      "regulation_type": "CIS",
+      "text": "Implement identity governance capabilities to manage entitlements, certifications, and access requests."
+    },
+    {
+      "id": "cis-26",
+      "title": "CIS - Cloud Logging & Monitoring",
+      "regulation_type": "CIS",
+      "text": "Centralize cloud logs and enable detection rules for cloud-specific threats and anomalies."
+    },
+    {
+      "id": "cis-27",
+      "title": "CIS - Secure Software Supply Chain",
+      "regulation_type": "CIS",
+      "text": "Vet build pipelines, sign artifacts, and validate dependencies to prevent supply chain compromise."
+    },
+    {
+      "id": "cis-28",
+      "title": "CIS - Data Encryption Key Rotation",
+      "regulation_type": "CIS",
+      "text": "Rotate encryption keys on a scheduled basis and after suspected compromise events."
+    },
+    {
+      "id": "cis-29",
+      "title": "CIS - Network Access Control",
+      "regulation_type": "CIS",
+      "text": "Enforce NAC policies to ensure only authorized devices can connect to sensitive networks."
+    },
+    {
+      "id": "cis-30",
+      "title": "CIS - Incident Forensics Capability",
+      "regulation_type": "CIS",
+      "text": "Ensure forensic tools and processes are in place to support comprehensive incident investigations."
+    },
+    {
+      "id": "sox-11",
+      "title": "SOX - IT General Controls (ITGC)",
+      "regulation_type": "SOX",
+      "text": "Implement ITGCs covering access, change management, program development, and operations supporting financial reporting."
+    },
+    {
+      "id": "sox-12",
+      "title": "SOX - Automated Controls Monitoring",
+      "regulation_type": "SOX",
+      "text": "Monitor automated financial controls for failures and notify owners for immediate remediation."
+    },
+    {
+      "id": "sox-13",
+      "title": "SOX - Evidence Repository",
+      "regulation_type": "SOX",
+      "text": "Store SOX evidence such as reconciliations, control tests, and sign-offs in a centralized repository for auditors."
+    },
+    {
+      "id": "sox-14",
+      "title": "SOX - User Access Recertification",
+      "regulation_type": "SOX",
+      "text": "Recertify user access to critical financial systems periodically and document approvals."
+    },
+    {
+      "id": "sox-15",
+      "title": "SOX - Control Owner Designation",
+      "regulation_type": "SOX",
+      "text": "Assign owners for each control responsible for testing, evidence, and remediation."
+    },
+    {
+      "id": "sox-16",
+      "title": "SOX - Finance Application Change Controls",
+      "regulation_type": "SOX",
+      "text": "Apply stricter change controls for finance apps including segregation of duties and independent testing."
+    },
+    {
+      "id": "sox-17",
+      "title": "SOX - Data Lineage for Financial Records",
+      "regulation_type": "SOX",
+      "text": "Document data flows used in financial reporting to validate accuracy and completeness of reports."
+    },
+    {
+      "id": "sox-18",
+      "title": "SOX - Period-End Close Controls",
+      "regulation_type": "SOX",
+      "text": "Establish controls to ensure accurate and timely period-end close processes with reconciliations."
+    },
+    {
+      "id": "sox-19",
+      "title": "SOX - Change Approval Audit Trail",
+      "regulation_type": "SOX",
+      "text": "Keep auditable records of approvals for changes impacting financial system processes."
+    },
+    {
+      "id": "sox-20",
+      "title": "SOX - Incident Impact Assessment on Financial Reporting",
+      "regulation_type": "SOX",
+      "text": "Assess cyber incidents for potential impacts on financial reporting and disclose material effects promptly."
+    },
+    {
+      "id": "dataresidency-11",
+      "title": "DataResidency - Jurisdictional Data Access Controls",
+      "regulation_type": "DataResidency",
+      "text": "Restrict administrative and support access to data based on jurisdictional rules and approvals."
+    },
+    {
+      "id": "dataresidency-12",
+      "title": "DataResidency - Local Legal Hold Processes",
+      "regulation_type": "DataResidency",
+      "text": "Implement legal hold mechanisms that respect local jurisdictions and preserve required data."
+    },
+    {
+      "id": "dataresidency-13",
+      "title": "DataResidency - Cross-Border Encryption Escrow",
+      "regulation_type": "DataResidency",
+      "text": "Consider escrow or key access arrangements to meet lawful access demands while protecting data privacy."
+    },
+    {
+      "id": "dataresidency-14",
+      "title": "DataResidency - Regional Compliance Reporting",
+      "regulation_type": "DataResidency",
+      "text": "Prepare compliance reports tailored to regional legal and regulatory obligations regarding data location."
+    },
+    {
+      "id": "dataresidency-15",
+      "title": "DataResidency - Edge Data Processing Controls",
+      "regulation_type": "DataResidency",
+      "text": "Control processing at edge locations to ensure local data handling and residency requirements are met."
+    },
+    {
+      "id": "privacy-11",
+      "title": "Privacy - Pseudonymization for Analytics",
+      "regulation_type": "Privacy",
+      "text": "Use pseudonymization for analytics datasets to reduce identifiability while preserving utility."
+    },
+    {
+      "id": "privacy-12",
+      "title": "Privacy - Vendor Privacy Contract Clauses",
+      "regulation_type": "Privacy",
+      "text": "Include clauses requiring vendor cooperation for data subject requests, audits, and breach notifications."
+    },
+    {
+      "id": "privacy-13",
+      "title": "Privacy - Consent Renewal for Long-Term Processing",
+      "regulation_type": "Privacy",
+      "text": "Implement consent renewal processes for processing activities that continue for extended periods."
+    },
+    {
+      "id": "privacy-14",
+      "title": "Privacy - Cross-Functional Privacy Reviews",
+      "regulation_type": "Privacy",
+      "text": "Require privacy sign-offs for new products that access personal data or introduce new processing activities."
+    },
+    {
+      "id": "privacy-15",
+      "title": "Privacy - Records of Data Sharing",
+      "regulation_type": "Privacy",
+      "text": "Maintain records of data shared with partners and recipients including purpose and retention obligations."
+    },
+    {
+      "id": "wcag-11",
+      "title": "WCAG - Accessible Error Handling",
+      "regulation_type": "WCAG",
+      "text": "Provide clear, accessible error messages and guidance that can be interpreted by assistive technologies."
+    },
+    {
+      "id": "wcag-12",
+      "title": "WCAG - Focus Management",
+      "regulation_type": "WCAG",
+      "text": "Manage keyboard focus appropriately during dynamic content updates to maintain usability for keyboard users."
+    },
+    {
+      "id": "esg-11",
+      "title": "ESG - Supplier Carbon Reporting",
+      "regulation_type": "ESG",
+      "text": "Request carbon footprint data from suppliers to evaluate scope 3 emissions and reduce environmental impact."
+    },
+    {
+      "id": "esg-12",
+      "title": "ESG - Board-Level ESG Oversight",
+      "regulation_type": "ESG",
+      "text": "Ensure the board has oversight and receives regular reporting on ESG strategy, risks, and performance."
+    },
+    {
+      "id": "incident-11",
+      "title": "IncidentResponse - Cross-Border Incident Handling",
+      "regulation_type": "IncidentResponse",
+      "text": "Coordinate cross-border incident response plans considering local laws for notifications and evidence handling."
+    },
+    {
+      "id": "incident-12",
+      "title": "IncidentResponse - Third-Party Notification Integration",
+      "regulation_type": "IncidentResponse",
+      "text": "Integrate vendor and partner notification procedures into incident response plans for coordinated action."
+    },
+    {
+      "id": "gdpr-61",
+      "title": "GDPR - Sensitive Processing Monitoring",
+      "regulation_type": "GDPR",
+      "text": "Monitor processing activities involving sensitive data and ensure elevated controls and approvals are in place."
+    },
+    {
+      "id": "gdpr-62",
+      "title": "GDPR - Data Flow Contracts",
+      "regulation_type": "GDPR",
+      "text": "Document contractual terms that govern the flow of personal data between controllers and processors."
+    },
+    {
+      "id": "gdpr-63",
+      "title": "GDPR - Consent for Cookies",
+      "regulation_type": "GDPR",
+      "text": "Implement cookie consent mechanisms that allow granular choices and record consent activity."
+    },
+    {
+      "id": "gdpr-64",
+      "title": "GDPR - Data Protection Metrics Publication",
+      "regulation_type": "GDPR",
+      "text": "Consider publishing non-sensitive privacy metrics to demonstrate transparency and accountability."
+    },
+    {
+      "id": "gdpr-65",
+      "title": "GDPR - Cross-Border Processor Oversight",
+      "regulation_type": "GDPR",
+      "text": "Perform enhanced oversight of processors handling EU personal data across multiple jurisdictions."
+    }
+]

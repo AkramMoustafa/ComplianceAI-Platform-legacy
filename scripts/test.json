@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "document_id": "TEST-AUDIT-001",
+    "department": "Compliance",
+    "owner": "Test User"
+  },
+  "results": [
+    {
+      "regulation_id": "TEST-REG-001",
+      "finding": "This is a test finding"
+    }
+  ]
+}
